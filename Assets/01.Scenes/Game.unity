@@ -10754,6 +10754,7 @@ MonoBehaviour:
   - {fileID: 1678000895}
   monsterDatas: []
   boxChance: 0.1
+  eliteIntervalSec: 90
   levelTime: 0
 --- !u!1 &473856035
 GameObject:

@@ -17,3 +17,18 @@ MonoBehaviour:
   timeLimit: 240
   killTarget: 150
   hpPercent: 0.8
+  allowedMonsters:
+  - {fileID: 11400000, guid: 86a7a0ecaf481e24c844adaf449d4e6c, type: 2}
+  - {fileID: 11400000, guid: a7c4f5add762d9340a59b1a9813330fd, type: 2}
+  - {fileID: 11400000, guid: 60723ad447c15e84ea2a521564227d0a, type: 2}
+  - {fileID: 11400000, guid: 89cb7818fdceea84d928fe152c18b249, type: 2}
+  - {fileID: 11400000, guid: 4fcce640ded2c074f94f3e6a1dbdea75, type: 2}
+  - {fileID: 11400000, guid: dae0b6e5dee885243a5be84851d08364, type: 2}
+  - {fileID: 11400000, guid: d0c75663f6a4cb442a11cc98e8c7307f, type: 2}
+  - {fileID: 11400000, guid: bd766ea2ef24c0f4781d9fe52eb0c1ec, type: 2}
+  - {fileID: 11400000, guid: 292cac66366f2894b9b4cf033bc443e5, type: 2}
+  - {fileID: 11400000, guid: 964602c8805db1845aa20d83f755ffe0, type: 2}
+  - {fileID: 11400000, guid: 32ea4b533e44b3d429b0fc9ad9b70a70, type: 2}
+  - {fileID: 11400000, guid: 407920b3d49dcea4fa1a302261093a67, type: 2}
+  - {fileID: 11400000, guid: 9151aa11786261e4c95c53c90b2619ed, type: 2}
+  - {fileID: 11400000, guid: 4abfe5758e5b1204e8e71316c802d57e, type: 2}

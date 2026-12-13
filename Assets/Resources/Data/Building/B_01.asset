@@ -18,7 +18,7 @@ MonoBehaviour:
   costGold: 500
   produceResourceId: Rs_01
   produceAmount: 1
-  produceTime: 30
+  produceTime: 20
   sizeX: 4
   sizeZ: 4
   maxLevel: 5

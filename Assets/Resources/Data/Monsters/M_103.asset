@@ -19,7 +19,7 @@ MonoBehaviour:
   health: 90
   speed: 1.7
   isEnemy: 1
-  damage: 11
+  damage: 10
   isStatic: 0
   spriteScale: 1.2
   score: 120

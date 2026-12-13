@@ -128,7 +128,13 @@ public class Player_Ctrl : MonoBehaviour
     private void OnCollisionStay2D(Collision2D coll)
     {
         if (!Game_Mgr.inst.isLive) return;
-        Game_Mgr.inst.health -= Time.fixedDeltaTime * 10;
+
+        // 몬스터별 dmg 스탯을 초당 접촉 피해량으로 사용 (이전엔 몬스터 종류 무관하게 고정 10/sec)
+        float dmgPerSec = 10f;
+        var enemy = coll.collider.GetComponent<Enemy_Ctrl>();
+        if (enemy != null && enemy.data != null) dmgPerSec = enemy.data.damage;
+
+        Game_Mgr.inst.health -= Time.fixedDeltaTime * dmgPerSec;
         CheckDead();
     }
 

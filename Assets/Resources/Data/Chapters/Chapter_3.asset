@@ -17,3 +17,10 @@ MonoBehaviour:
   timeLimit: 150
   killTarget: 60
   hpPercent: 0.5
+  allowedMonsters:
+  - {fileID: 11400000, guid: a7c4f5add762d9340a59b1a9813330fd, type: 2}
+  - {fileID: 11400000, guid: 60723ad447c15e84ea2a521564227d0a, type: 2}
+  - {fileID: 11400000, guid: d0c75663f6a4cb442a11cc98e8c7307f, type: 2}
+  - {fileID: 11400000, guid: 407920b3d49dcea4fa1a302261093a67, type: 2}
+  - {fileID: 11400000, guid: 9151aa11786261e4c95c53c90b2619ed, type: 2}
+  - {fileID: 11400000, guid: 4abfe5758e5b1204e8e71316c802d57e, type: 2}
