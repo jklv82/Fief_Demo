@@ -50,3 +50,7 @@ screenshot_*.png
 .DS_Store
 Thumbs.db
 /claude
+
+# Dev screenshots
+/Assets/Screenshots/
+/Assets/Screenshots.meta
