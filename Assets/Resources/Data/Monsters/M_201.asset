@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ad4c67ca429475345af85a05c7fdf68b, type: 3}
+  m_Name: M_201
+  m_EditorClassIdentifier: 
+  enemyID: M_201
+  enemyName: "\uACE0\uB300 \uACE8\uB818"
+  spriteType: 10
+  myRank: 2
+  health: 1000
+  speed: 1
+  isEnemy: 1
+  damage: 20
+  isStatic: 0
+  spriteScale: 1.8
+  score: 500
+  isBoss: 1
+  info: "\uB2E8\uB2E8\uD558\uACE0 \uB290\uB9B0 \uBCF4\uC2A4"
+  enemyPrefab: {fileID: 3433576570403720986, guid: e1b38ee19df10e3439e6070839284915, type: 3}
+  behaviorId: Bh_BossPattern
+  projectileId: 
+  patternGroupId: GolemPattern

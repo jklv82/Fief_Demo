@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e56740f251fa6dc4891d13dda6a14c23, type: 3}
+  m_Name: Bh_RangedKeep
+  m_EditorClassIdentifier: 
+  behaviorId: Bh_RangedKeep
+  moveType: 2
+  attackType: 1
+  detectRange: 99
+  attackRange: 6
+  keepDistance: 4.5
+  stopDistance: 3.2
+  attackCooldown: 2
+  castTime: 0.5
+  canFly: 0
+  contactDamageInterval: 0
+  desc: "\uC77C\uC815 \uAC70\uB9AC\uB97C \uC720\uC9C0\uD558\uBA70 \uD22C\uC0AC\uCCB4\uB97C
+    \uBC1C\uC0AC\uD55C\uB2E4"

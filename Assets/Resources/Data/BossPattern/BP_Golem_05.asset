@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 302be6d7f53bb3e4c94b8e6dfea00f14, type: 3}
+  m_Name: BP_Golem_05
+  m_EditorClassIdentifier: 
+  patternId: BP_Golem_05
+  patternGroupId: GolemPattern
+  patternName: "\uCDA9\uACA9\uD30C"
+  patternType: 4
+  minPhase: 2
+  cooldown: 12
+  castTime: 1.2
+  activeTime: 1
+  damage: 25
+  range: 0
+  radius: 4
+  speed: 0
+  count: 1
+  interval: 0
+  weight: 4
+  projectileId: 
+  warningPrefabName: Warning_Ring
+  effectPrefabName: Fx_ShockWave
+  warningPrefab: {fileID: 5767029869009133102, guid: ed1bd21994342664a96eb6f6572072ed, type: 3}
+  effectPrefab: {fileID: 8717433893583216653, guid: 9cb6356151a93184bb5c7755677a30e1, type: 3}
+  animTrigger: ShockWave
+  desc: "2\uD398\uC774\uC988\uC5D0\uC11C \uC0AC\uC6A9\uD558\uB294 \uAD11\uC5ED \uCDA9\uACA9\uD30C"

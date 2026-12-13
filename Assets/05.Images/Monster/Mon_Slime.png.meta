@@ -1,0 +1,431 @@
+fileFormatVersion: 2
+guid: 075da7c4ff0bad64c8c799a43cce4f18
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3397937163947492364
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_54 (8)-Photoroom_0"
+  - first:
+      213: -5588005078294189074
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_54 (8)-Photoroom_1"
+  - first:
+      213: 6882538812748692693
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_54 (8)-Photoroom_2"
+  - first:
+      213: 7907839498411083985
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_54 (8)-Photoroom_3"
+  - first:
+      213: -7280551306859759229
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_54 (8)-Photoroom_4"
+  - first:
+      213: 302033925800510587
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_54 (8)-Photoroom_5"
+  - first:
+      213: -5810670706515000146
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_54 (8)-Photoroom_6"
+  - first:
+      213: 9099779999480828509
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_54 (8)-Photoroom_7"
+  - first:
+      213: -2435692789880003803
+    second: Mon_Slime_0
+  - first:
+      213: 2340852872908214172
+    second: Mon_Slime_1
+  - first:
+      213: 7064721370251473597
+    second: Mon_Slime_2
+  - first:
+      213: 6080531023405213844
+    second: Mon_Slime_3
+  - first:
+      213: -5093423346636370676
+    second: Mon_Slime_4
+  - first:
+      213: 7265160444366783144
+    second: Mon_Slime_5
+  - first:
+      213: -6227449407982061049
+    second: Mon_Slime_6
+  - first:
+      213: 4870019717158496641
+    second: Mon_Slime_7
+  - first:
+      213: 1015607039298549640
+    second: Mon_Slime_8
+  - first:
+      213: 535570548893731508
+    second: Mon_Slime_9
+  - first:
+      213: 3058826626481981657
+    second: Mon_Slime_10
+  - first:
+      213: -1151235871938548270
+    second: Mon_Slime_11
+  - first:
+      213: 6263285567674212115
+    second: Mon_Slime_Run_0
+  - first:
+      213: -4332925669588631894
+    second: Mon_Slime_Run_1
+  - first:
+      213: 6673611892059047538
+    second: Mon_Slime_Run_2
+  - first:
+      213: -6191000606662670938
+    second: Mon_Slime_Run_3
+  - first:
+      213: 8101805836764659632
+    second: Mon_Slime_Run_4
+  - first:
+      213: -6228861155147650507
+    second: Mon_Slime_Run_5
+  - first:
+      213: 5679480524818856276
+    second: Mon_Slime_Hit
+  - first:
+      213: 476326734870353122
+    second: Mon_Slime_Dead
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 170
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Mon_Slime_Run_0
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 568
+        width: 165
+        height: 122
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31f5d0c1a09abe650800000000000000
+      internalID: 6263285567674212115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Slime_Run_1
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 568
+        width: 172
+        height: 122
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aae7ff17f0b5ed3c0800000000000000
+      internalID: -4332925669588631894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Slime_Run_2
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 568
+        width: 178
+        height: 122
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 276800358ae6d9c50800000000000000
+      internalID: 6673611892059047538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Slime_Run_3
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 568
+        width: 159
+        height: 122
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a5c4a3efb5251aa0800000000000000
+      internalID: -6191000606662670938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Slime_Run_4
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 568
+        width: 176
+        height: 122
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bf3b8bbb756f6070800000000000000
+      internalID: 8101805836764659632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Slime_Run_5
+      rect:
+        serializedVersion: 2
+        x: 1210
+        y: 568
+        width: 172
+        height: 122
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53ae13408c3ae89a0800000000000000
+      internalID: -6228861155147650507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Slime_Hit
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 306
+        width: 165
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 459b396327191de40800000000000000
+      internalID: 5679480524818856276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Slime_Dead
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 306
+        width: 195
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e418f444a04c9600800000000000000
+      internalID: 476326734870353122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_54 (8)-Photoroom_0": -3397937163947492364
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_54 (8)-Photoroom_1": -5588005078294189074
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_54 (8)-Photoroom_2": 6882538812748692693
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_54 (8)-Photoroom_3": 7907839498411083985
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_54 (8)-Photoroom_4": -7280551306859759229
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_54 (8)-Photoroom_5": 302033925800510587
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_54 (8)-Photoroom_6": -5810670706515000146
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_54 (8)-Photoroom_7": 9099779999480828509
+      Mon_Slime_0: -2435692789880003803
+      Mon_Slime_1: 2340852872908214172
+      Mon_Slime_10: 3058826626481981657
+      Mon_Slime_11: -1151235871938548270
+      Mon_Slime_2: 7064721370251473597
+      Mon_Slime_3: 6080531023405213844
+      Mon_Slime_4: -5093423346636370676
+      Mon_Slime_5: 7265160444366783144
+      Mon_Slime_6: -6227449407982061049
+      Mon_Slime_7: 4870019717158496641
+      Mon_Slime_8: 1015607039298549640
+      Mon_Slime_9: 535570548893731508
+      Mon_Slime_Dead: 476326734870353122
+      Mon_Slime_Hit: 5679480524818856276
+      Mon_Slime_Run_0: 6263285567674212115
+      Mon_Slime_Run_1: -4332925669588631894
+      Mon_Slime_Run_2: 6673611892059047538
+      Mon_Slime_Run_3: -6191000606662670938
+      Mon_Slime_Run_4: 8101805836764659632
+      Mon_Slime_Run_5: -6228861155147650507
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

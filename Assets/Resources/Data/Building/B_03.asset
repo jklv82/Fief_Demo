@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4782a269872c08447acc58cb43b05044, type: 3}
+  m_Name: B_03
+  m_EditorClassIdentifier: 
+  id: B_03
+  buildingName: "\uC218\uC815 \uAD11\uC0B0"
+  buildingType: 0
+  costGold: 1000
+  produceResourceId: Rs_03
+  produceAmount: 1
+  produceTime: 60
+  sizeX: 4
+  sizeZ: 4
+  maxLevel: 5
+  upgradeCostGold: 200
+  upgradeAmountBonus: 1
+  desc: "\uD06C\uB9AC\uC2A4\uD0C8 \uC0DD\uC0B0\uD558\uB294 \uD76C\uADC0 \uC790\uC5F0
+    \uAC74\uBB3C"
+  buildingPrefab: {fileID: 6093574447994873519, guid: fb47a8498a74b9342849321a613097b6, type: 3}

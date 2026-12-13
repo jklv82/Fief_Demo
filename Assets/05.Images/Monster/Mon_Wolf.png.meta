@@ -1,0 +1,431 @@
+fileFormatVersion: 2
+guid: 3a7e03f471b34bd4981639d6308cdac4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -840072406127312579
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_54 (9)-Photoroom_0"
+  - first:
+      213: -9159306887964473659
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_54 (9)-Photoroom_1"
+  - first:
+      213: -4901676265543287556
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_54 (9)-Photoroom_2"
+  - first:
+      213: 8294636499202448788
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_54 (9)-Photoroom_3"
+  - first:
+      213: 2077879589585517733
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_54 (9)-Photoroom_4"
+  - first:
+      213: -2311453077517329187
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_54 (9)-Photoroom_5"
+  - first:
+      213: -3948427138795203279
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_54 (9)-Photoroom_6"
+  - first:
+      213: 5714786592989571685
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_54 (9)-Photoroom_7"
+  - first:
+      213: -3457509508690626146
+    second: Mon_Wolf_0
+  - first:
+      213: 3457268081253327025
+    second: Mon_Wolf_1
+  - first:
+      213: -7092960579489141924
+    second: Mon_Wolf_2
+  - first:
+      213: -1114960388156001006
+    second: Mon_Wolf_3
+  - first:
+      213: -7145099389605280163
+    second: Mon_Wolf_4
+  - first:
+      213: -5347448630979321071
+    second: Mon_Wolf_5
+  - first:
+      213: 8609937319678371731
+    second: Mon_Wolf_6
+  - first:
+      213: 256000745584208736
+    second: Mon_Wolf_7
+  - first:
+      213: 724326431631995856
+    second: Mon_Wolf_8
+  - first:
+      213: -3297873870347341973
+    second: Mon_Wolf_9
+  - first:
+      213: 8867434783306747450
+    second: Mon_Wolf_10
+  - first:
+      213: -1804747687826884484
+    second: Mon_Wolf_11
+  - first:
+      213: -2199145991446747332
+    second: Mon_Wolf_Run_0
+  - first:
+      213: 4301905422257690637
+    second: Mon_Wolf_Run_1
+  - first:
+      213: 2250525890850681516
+    second: Mon_Wolf_Run_2
+  - first:
+      213: 5546917935290192945
+    second: Mon_Wolf_Run_3
+  - first:
+      213: -6761130838928723515
+    second: Mon_Wolf_Run_4
+  - first:
+      213: -6110952098067648675
+    second: Mon_Wolf_Run_5
+  - first:
+      213: 7772288399348286648
+    second: Mon_Wolf_Hit
+  - first:
+      213: 1643092223280574736
+    second: Mon_Wolf_Dead
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 170
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Mon_Wolf_Run_0
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 580
+        width: 194
+        height: 150
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c37a7925f501b71e0800000000000000
+      internalID: -2199145991446747332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Wolf_Run_1
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 580
+        width: 213
+        height: 150
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d081ff6603073bb30800000000000000
+      internalID: 4301905422257690637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Wolf_Run_2
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 580
+        width: 168
+        height: 150
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca279f9bf597b3f10800000000000000
+      internalID: 2250525890850681516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Wolf_Run_3
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 580
+        width: 197
+        height: 150
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 134173b297c9afc40800000000000000
+      internalID: 5546917935290192945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Wolf_Run_4
+      rect:
+        serializedVersion: 2
+        x: 993
+        y: 580
+        width: 203
+        height: 150
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c1f6b1f253ab22a0800000000000000
+      internalID: -6761130838928723515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Wolf_Run_5
+      rect:
+        serializedVersion: 2
+        x: 1230
+        y: 580
+        width: 167
+        height: 150
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5fef3ba179813ba0800000000000000
+      internalID: -6110952098067648675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Wolf_Hit
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 296
+        width: 198
+        height: 127
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b44b0fae17bcdb60800000000000000
+      internalID: 7772288399348286648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Wolf_Dead
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 296
+        width: 240
+        height: 127
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01178ddebaf6dc610800000000000000
+      internalID: 1643092223280574736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_54 (9)-Photoroom_0": -840072406127312579
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_54 (9)-Photoroom_1": -9159306887964473659
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_54 (9)-Photoroom_2": -4901676265543287556
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_54 (9)-Photoroom_3": 8294636499202448788
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_54 (9)-Photoroom_4": 2077879589585517733
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_54 (9)-Photoroom_5": -2311453077517329187
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_54 (9)-Photoroom_6": -3948427138795203279
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_54 (9)-Photoroom_7": 5714786592989571685
+      Mon_Wolf_0: -3457509508690626146
+      Mon_Wolf_1: 3457268081253327025
+      Mon_Wolf_10: 8867434783306747450
+      Mon_Wolf_11: -1804747687826884484
+      Mon_Wolf_2: -7092960579489141924
+      Mon_Wolf_3: -1114960388156001006
+      Mon_Wolf_4: -7145099389605280163
+      Mon_Wolf_5: -5347448630979321071
+      Mon_Wolf_6: 8609937319678371731
+      Mon_Wolf_7: 256000745584208736
+      Mon_Wolf_8: 724326431631995856
+      Mon_Wolf_9: -3297873870347341973
+      Mon_Wolf_Dead: 1643092223280574736
+      Mon_Wolf_Hit: 7772288399348286648
+      Mon_Wolf_Run_0: -2199145991446747332
+      Mon_Wolf_Run_1: 4301905422257690637
+      Mon_Wolf_Run_2: 2250525890850681516
+      Mon_Wolf_Run_3: 5546917935290192945
+      Mon_Wolf_Run_4: -6761130838928723515
+      Mon_Wolf_Run_5: -6110952098067648675
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

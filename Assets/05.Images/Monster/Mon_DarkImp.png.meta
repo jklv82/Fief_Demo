@@ -1,0 +1,605 @@
+fileFormatVersion: 2
+guid: 4d2deb4df4eaf48438d7bb8360778ace
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3828125099479522928
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_52 (1)-Photoroom_0"
+  - first:
+      213: -6693588357018315496
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_52 (1)-Photoroom_1"
+  - first:
+      213: 6217001478170934472
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_52 (1)-Photoroom_2"
+  - first:
+      213: 75654449200681405
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_52 (1)-Photoroom_3"
+  - first:
+      213: 5734012972296317011
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_52 (1)-Photoroom_4"
+  - first:
+      213: 8238259041751775545
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_52 (1)-Photoroom_5"
+  - first:
+      213: -2917833951532064777
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_52 (1)-Photoroom_6"
+  - first:
+      213: 5158384963604910699
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_52 (1)-Photoroom_7"
+  - first:
+      213: -6719628772533351618
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_52 (1)-Photoroom_8"
+  - first:
+      213: 70798338856198356
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_52 (1)-Photoroom_9"
+  - first:
+      213: 3939334553060602450
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_52 (1)-Photoroom_10"
+  - first:
+      213: 8910786060531818374
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_52 (1)-Photoroom_11"
+  - first:
+      213: -6764513806318590154
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_52 (1)-Photoroom_12"
+  - first:
+      213: -7739582338992357807
+    second: Mon_DarkImp_0
+  - first:
+      213: -3363289999332698673
+    second: Mon_DarkImp_1
+  - first:
+      213: 6361163302329877465
+    second: Mon_DarkImp_2
+  - first:
+      213: 8110590487341360555
+    second: Mon_DarkImp_3
+  - first:
+      213: 4664220438194005902
+    second: Mon_DarkImp_4
+  - first:
+      213: 8528912841150877604
+    second: Mon_DarkImp_5
+  - first:
+      213: -8514190009781920319
+    second: Mon_DarkImp_6
+  - first:
+      213: -1929401951640723537
+    second: Mon_DarkImp_7
+  - first:
+      213: 2526652765814290497
+    second: Mon_DarkImp_8
+  - first:
+      213: 4250398337455309288
+    second: Mon_DarkImp_9
+  - first:
+      213: -1461250920484161204
+    second: Mon_DarkImp_10
+  - first:
+      213: -6555032879903255216
+    second: Mon_DarkImp_11
+  - first:
+      213: -2114348022730265768
+    second: Mon_DarkImp_12
+  - first:
+      213: -8168822116979715799
+    second: Mon_DarkImp_13
+  - first:
+      213: 7168938112719187825
+    second: Mon_DarkImp_14
+  - first:
+      213: -4954207572315579818
+    second: Mon_DarkImp_15
+  - first:
+      213: 440118229189449970
+    second: Mon_DarkImp_16
+  - first:
+      213: 7340121842692349583
+    second: Mon_DarkImp_17
+  - first:
+      213: 5563457354313575379
+    second: Mon_DarkImp_Run_0
+  - first:
+      213: 6319170976551706824
+    second: Mon_DarkImp_Run_1
+  - first:
+      213: -6000251447630420062
+    second: Mon_DarkImp_Run_2
+  - first:
+      213: -3692955002583124494
+    second: Mon_DarkImp_Run_3
+  - first:
+      213: -8239421821148077543
+    second: Mon_DarkImp_Run_4
+  - first:
+      213: -6468851796967757692
+    second: Mon_DarkImp_Run_5
+  - first:
+      213: 6095335274538991874
+    second: Mon_DarkImp_Attack_0
+  - first:
+      213: 3769086190824700637
+    second: Mon_DarkImp_Attack_1
+  - first:
+      213: 6572858255224635458
+    second: Mon_DarkImp_Attack_2
+  - first:
+      213: 4881442381025111275
+    second: Mon_DarkImp_Attack_3
+  - first:
+      213: 485235934402935957
+    second: Mon_DarkImp_Attack_4
+  - first:
+      213: -1478588995200091833
+    second: Mon_DarkImp_Hit
+  - first:
+      213: -1573804610261181240
+    second: Mon_DarkImp_Dead
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 170
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Mon_DarkImp_Run_0
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 703
+        width: 159
+        height: 202
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3db25eebcfe553d40800000000000000
+      internalID: 5563457354313575379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_DarkImp_Run_1
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 703
+        width: 148
+        height: 202
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c0a254d58432b750800000000000000
+      internalID: 6319170976551706824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_DarkImp_Run_2
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 703
+        width: 161
+        height: 202
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a727fc5913dabca0800000000000000
+      internalID: -6000251447630420062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_DarkImp_Run_3
+      rect:
+        serializedVersion: 2
+        x: 749
+        y: 703
+        width: 150
+        height: 202
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f5f783cdfcffbcc0800000000000000
+      internalID: -3692955002583124494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_DarkImp_Run_4
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 703
+        width: 156
+        height: 202
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 912eddb0281b7ad80800000000000000
+      internalID: -8239421821148077543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_DarkImp_Run_5
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 703
+        width: 156
+        height: 202
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 488e61960950a36a0800000000000000
+      internalID: -6468851796967757692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_DarkImp_Attack_0
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 416
+        width: 206
+        height: 194
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2010ec1432bf69450800000000000000
+      internalID: 6095335274538991874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_DarkImp_Attack_1
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 416
+        width: 222
+        height: 194
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddabfebcbeb7e4430800000000000000
+      internalID: 3769086190824700637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_DarkImp_Attack_2
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 416
+        width: 219
+        height: 194
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24088a532cb773b50800000000000000
+      internalID: 6572858255224635458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_DarkImp_Attack_3
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 416
+        width: 244
+        height: 194
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bece9888bfd5eb340800000000000000
+      internalID: 4881442381025111275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_DarkImp_Attack_4
+      rect:
+        serializedVersion: 2
+        x: 1237
+        y: 416
+        width: 103
+        height: 194
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59c775ee287ebb600800000000000000
+      internalID: 485235934402935957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_DarkImp_Hit
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 160
+        width: 185
+        height: 194
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 749fb4c842ffa7be0800000000000000
+      internalID: -1478588995200091833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_DarkImp_Dead
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 160
+        width: 306
+        height: 194
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cc928b9b09b82ae0800000000000000
+      internalID: -1573804610261181240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: c908dba22771a124199bdc74ffe2fb73
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Attak 0: 5158384963604910699
+      Attak 1: 70798338856198356
+      Attak 2: 3939334553060602450
+      Attak 3: 8910786060531818374
+      DarkBall: -6764513806318590154
+      Dead: -6719628772533351618
+      Hit: -2917833951532064777
+      Mon_DarkImp_0: -7739582338992357807
+      Mon_DarkImp_1: -3363289999332698673
+      Mon_DarkImp_10: -1461250920484161204
+      Mon_DarkImp_11: -6555032879903255216
+      Mon_DarkImp_12: -2114348022730265768
+      Mon_DarkImp_13: -8168822116979715799
+      Mon_DarkImp_14: 7168938112719187825
+      Mon_DarkImp_15: -4954207572315579818
+      Mon_DarkImp_16: 440118229189449970
+      Mon_DarkImp_17: 7340121842692349583
+      Mon_DarkImp_2: 6361163302329877465
+      Mon_DarkImp_3: 8110590487341360555
+      Mon_DarkImp_4: 4664220438194005902
+      Mon_DarkImp_5: 8528912841150877604
+      Mon_DarkImp_6: -8514190009781920319
+      Mon_DarkImp_7: -1929401951640723537
+      Mon_DarkImp_8: 2526652765814290497
+      Mon_DarkImp_9: 4250398337455309288
+      Mon_DarkImp_Attack_0: 6095335274538991874
+      Mon_DarkImp_Attack_1: 3769086190824700637
+      Mon_DarkImp_Attack_2: 6572858255224635458
+      Mon_DarkImp_Attack_3: 4881442381025111275
+      Mon_DarkImp_Attack_4: 485235934402935957
+      Mon_DarkImp_Dead: -1573804610261181240
+      Mon_DarkImp_Hit: -1478588995200091833
+      Mon_DarkImp_Run_0: 5563457354313575379
+      Mon_DarkImp_Run_1: 6319170976551706824
+      Mon_DarkImp_Run_2: -6000251447630420062
+      Mon_DarkImp_Run_3: -3692955002583124494
+      Mon_DarkImp_Run_4: -8239421821148077543
+      Mon_DarkImp_Run_5: -6468851796967757692
+      Run 0: 3828125099479522928
+      Run 1: -6693588357018315496
+      Run 2: 6217001478170934472
+      Run 3: 75654449200681405
+      Run 4: 5734012972296317011
+      Run 5: 8238259041751775545
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

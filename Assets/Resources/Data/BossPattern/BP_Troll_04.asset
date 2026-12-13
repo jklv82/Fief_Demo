@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 302be6d7f53bb3e4c94b8e6dfea00f14, type: 3}
+  m_Name: BP_Troll_04
+  m_EditorClassIdentifier: 
+  patternId: BP_Troll_04
+  patternGroupId: TrollPattern
+  patternName: "\uAD11\uD3ED\uD654"
+  patternType: 8
+  minPhase: 2
+  cooldown: 20
+  castTime: 1
+  activeTime: 8
+  damage: 0
+  range: 0
+  radius: 0
+  speed: 0
+  count: 1
+  interval: 0
+  weight: 3
+  projectileId: 
+  warningPrefabName: Warning_Circle
+  effectPrefabName: Fx_Enrage
+  warningPrefab: {fileID: 0}
+  effectPrefab: {fileID: 2803850015952588445, guid: 30ba637b75ee212499f63f93b5ca21c2, type: 3}
+  animTrigger: Enrage
+  desc: "\uC77C\uC815 \uC2DC\uAC04 \uC774\uB3D9\uC18D\uB3C4\uC640 \uACF5\uACA9\uC18D\uB3C4\uAC00
+    \uC99D\uAC00\uD55C\uB2E4"

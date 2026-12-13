@@ -1,0 +1,431 @@
+fileFormatVersion: 2
+guid: 27da52b54c57a564882f0b7516265087
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8476337731645510839
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_53 (7)-Photoroom_0"
+  - first:
+      213: 6700427658529963953
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_53 (7)-Photoroom_1"
+  - first:
+      213: 1543919822211298572
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_53 (7)-Photoroom_2"
+  - first:
+      213: -6082069757432062310
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_53 (7)-Photoroom_3"
+  - first:
+      213: 3693529975510716771
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_53 (7)-Photoroom_4"
+  - first:
+      213: -1682144283456410598
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_53 (7)-Photoroom_5"
+  - first:
+      213: 5429398619709841940
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_53 (7)-Photoroom_6"
+  - first:
+      213: 4341742164860757255
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_53 (7)-Photoroom_7"
+  - first:
+      213: 7042692617427854643
+    second: Mon_Orc_0
+  - first:
+      213: 6829853703142712633
+    second: Mon_Orc_1
+  - first:
+      213: 1794093138835881876
+    second: Mon_Orc_2
+  - first:
+      213: -4597090745148316459
+    second: Mon_Orc_3
+  - first:
+      213: -6845693703953240669
+    second: Mon_Orc_4
+  - first:
+      213: -6307385145570818923
+    second: Mon_Orc_5
+  - first:
+      213: 2900990778249516830
+    second: Mon_Orc_6
+  - first:
+      213: -8169589282600196858
+    second: Mon_Orc_7
+  - first:
+      213: -6715651420251069201
+    second: Mon_Orc_8
+  - first:
+      213: -4765792655710059196
+    second: Mon_Orc_9
+  - first:
+      213: -7879402461030392018
+    second: Mon_Orc_10
+  - first:
+      213: -1996849275027036860
+    second: Mon_Orc_11
+  - first:
+      213: 8869938766760912842
+    second: Mon_Orc_Run_0
+  - first:
+      213: -2036134672200405746
+    second: Mon_Orc_Run_1
+  - first:
+      213: 4405060229332888349
+    second: Mon_Orc_Run_2
+  - first:
+      213: 3545821712681506538
+    second: Mon_Orc_Run_3
+  - first:
+      213: -2079721648940259333
+    second: Mon_Orc_Run_4
+  - first:
+      213: 5528710991045976467
+    second: Mon_Orc_Run_5
+  - first:
+      213: 904356034201238613
+    second: Mon_Orc_Hit
+  - first:
+      213: 3134032765601791911
+    second: Mon_Orc_Dead
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 170
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Mon_Orc_Run_0
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 619
+        width: 212
+        height: 203
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac7204c305a581b70800000000000000
+      internalID: 8869938766760912842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Orc_Run_1
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 619
+        width: 200
+        height: 203
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0d63a4bd423eb3e0800000000000000
+      internalID: -2036134672200405746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Orc_Run_2
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 619
+        width: 195
+        height: 203
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1b669780fae12d30800000000000000
+      internalID: 4405060229332888349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Orc_Run_3
+      rect:
+        serializedVersion: 2
+        x: 753
+        y: 619
+        width: 203
+        height: 203
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae69f35af0a453130800000000000000
+      internalID: 3545821712681506538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Orc_Run_4
+      rect:
+        serializedVersion: 2
+        x: 985
+        y: 619
+        width: 199
+        height: 203
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf7e93bdd285323e0800000000000000
+      internalID: -2079721648940259333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Orc_Run_5
+      rect:
+        serializedVersion: 2
+        x: 1212
+        y: 619
+        width: 202
+        height: 203
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 391e71f9a5de9bc40800000000000000
+      internalID: 5528710991045976467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Orc_Hit
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 318
+        width: 219
+        height: 210
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55cbb09850bec8c00800000000000000
+      internalID: 904356034201238613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Orc_Dead
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 318
+        width: 314
+        height: 210
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7af312c02325e7b20800000000000000
+      internalID: 3134032765601791911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_53 (7)-Photoroom_0": -8476337731645510839
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_53 (7)-Photoroom_1": 6700427658529963953
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_53 (7)-Photoroom_2": 1543919822211298572
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_53 (7)-Photoroom_3": -6082069757432062310
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_53 (7)-Photoroom_4": 3693529975510716771
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_53 (7)-Photoroom_5": -1682144283456410598
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_53 (7)-Photoroom_6": 5429398619709841940
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_53 (7)-Photoroom_7": 4341742164860757255
+      Mon_Orc_0: 7042692617427854643
+      Mon_Orc_1: 6829853703142712633
+      Mon_Orc_10: -7879402461030392018
+      Mon_Orc_11: -1996849275027036860
+      Mon_Orc_2: 1794093138835881876
+      Mon_Orc_3: -4597090745148316459
+      Mon_Orc_4: -6845693703953240669
+      Mon_Orc_5: -6307385145570818923
+      Mon_Orc_6: 2900990778249516830
+      Mon_Orc_7: -8169589282600196858
+      Mon_Orc_8: -6715651420251069201
+      Mon_Orc_9: -4765792655710059196
+      Mon_Orc_Dead: 3134032765601791911
+      Mon_Orc_Hit: 904356034201238613
+      Mon_Orc_Run_0: 8869938766760912842
+      Mon_Orc_Run_1: -2036134672200405746
+      Mon_Orc_Run_2: 4405060229332888349
+      Mon_Orc_Run_3: 3545821712681506538
+      Mon_Orc_Run_4: -2079721648940259333
+      Mon_Orc_Run_5: 5528710991045976467
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

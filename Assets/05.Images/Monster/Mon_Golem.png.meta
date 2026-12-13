@@ -1,0 +1,913 @@
+fileFormatVersion: 2
+guid: 97890431cd70bdc4884403b04524a6da
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4891860280638934400
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (2)-Photoroom_0"
+  - first:
+      213: -1599142642552678428
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (2)-Photoroom_1"
+  - first:
+      213: 4284534685077278480
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (2)-Photoroom_2"
+  - first:
+      213: 7164935766246911152
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (2)-Photoroom_3"
+  - first:
+      213: -3144909553856063588
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (2)-Photoroom_4"
+  - first:
+      213: -8528794665332710816
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (2)-Photoroom_5"
+  - first:
+      213: 9197645176609970633
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (2)-Photoroom_6"
+  - first:
+      213: 445456364979062790
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (2)-Photoroom_7"
+  - first:
+      213: 3970202038730313961
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (2)-Photoroom_8"
+  - first:
+      213: 998860370030560677
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (2)-Photoroom_9"
+  - first:
+      213: 4135909408640526955
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (2)-Photoroom_10"
+  - first:
+      213: -6538079010811686547
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (2)-Photoroom_11"
+  - first:
+      213: 7826634514448136940
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (2)-Photoroom_12"
+  - first:
+      213: 7140286050312272683
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (2)-Photoroom_13"
+  - first:
+      213: 1105965182733502080
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (2)-Photoroom_14"
+  - first:
+      213: 5400847607413803229
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (2)-Photoroom_15"
+  - first:
+      213: 7089244425233508372
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (2)-Photoroom_16"
+  - first:
+      213: 8926285473254758272
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (2)-Photoroom_17"
+  - first:
+      213: 6141298111526078094
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (2)-Photoroom_18"
+  - first:
+      213: 5740070014102926333
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (2)-Photoroom_19"
+  - first:
+      213: -9168947765113165437
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (2)-Photoroom_20"
+  - first:
+      213: -2707222230482681040
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (2)-Photoroom_21"
+  - first:
+      213: -7913130077384803997
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (2)-Photoroom_22"
+  - first:
+      213: 3038763308474609766
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (2)-Photoroom_23"
+  - first:
+      213: -6139566715053876764
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (2)-Photoroom_24"
+  - first:
+      213: 3066137110645378696
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (2)-Photoroom_25"
+  - first:
+      213: 6382669504584712975
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (2)-Photoroom_26"
+  - first:
+      213: -8876575375040209680
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (2)-Photoroom_27"
+  - first:
+      213: 6843906200824386227
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (2)-Photoroom_28"
+  - first:
+      213: -5036520219590978369
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (2)-Photoroom_29"
+  - first:
+      213: -2867940183440348040
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (2)-Photoroom_30"
+  - first:
+      213: -6756226281700010561
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (2)-Photoroom_31"
+  - first:
+      213: 9075605289636244213
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (2)-Photoroom_32"
+  - first:
+      213: 5808427989118738183
+    second: Mon_Golem_0
+  - first:
+      213: 1354828726559119595
+    second: Mon_Golem_1
+  - first:
+      213: 5199707552203943687
+    second: Mon_Golem_2
+  - first:
+      213: 1361996712395048761
+    second: Mon_Golem_3
+  - first:
+      213: -1263136074703146581
+    second: Mon_Golem_4
+  - first:
+      213: 2959890727219272194
+    second: Mon_Golem_5
+  - first:
+      213: -5224017660609772551
+    second: Mon_Golem_6
+  - first:
+      213: -5978735412581447691
+    second: Mon_Golem_7
+  - first:
+      213: -4428656615762358414
+    second: Mon_Golem_8
+  - first:
+      213: -5741992844449606894
+    second: Mon_Golem_9
+  - first:
+      213: -5010513051738615951
+    second: Mon_Golem_10
+  - first:
+      213: -8474991063227884062
+    second: Mon_Golem_11
+  - first:
+      213: 6821561042054216164
+    second: Mon_Golem_12
+  - first:
+      213: -846152794600770675
+    second: Mon_Golem_13
+  - first:
+      213: 8003796019089974997
+    second: Mon_Golem_14
+  - first:
+      213: 1605618262741463424
+    second: Mon_Golem_15
+  - first:
+      213: 5582490264700108944
+    second: Mon_Golem_16
+  - first:
+      213: -4418038232651301841
+    second: Mon_Golem_17
+  - first:
+      213: 1047075267662399932
+    second: Mon_Golem_18
+  - first:
+      213: -1904739490870743755
+    second: Mon_Golem_19
+  - first:
+      213: -20041561730261
+    second: Mon_Golem_20
+  - first:
+      213: 1496096108925331539
+    second: Mon_Golem_21
+  - first:
+      213: -4409330595567190236
+    second: Mon_Golem_22
+  - first:
+      213: -3292745354737164208
+    second: Mon_Golem_23
+  - first:
+      213: 2633424289493105482
+    second: Mon_Golem_Run_0
+  - first:
+      213: -924257706918356960
+    second: Mon_Golem_Run_1
+  - first:
+      213: -5137591592893412476
+    second: Mon_Golem_Run_2
+  - first:
+      213: 7124236036324361107
+    second: Mon_Golem_Run_3
+  - first:
+      213: 6843099338172124917
+    second: Mon_Golem_Run_4
+  - first:
+      213: 3773161036139870642
+    second: Mon_Golem_Run_5
+  - first:
+      213: -7663248797984585063
+    second: Mon_Golem_Attack_0
+  - first:
+      213: 7588518820225474396
+    second: Mon_Golem_Attack_1
+  - first:
+      213: 5992247854712667124
+    second: Mon_Golem_Attack_2
+  - first:
+      213: -427156513068436925
+    second: Mon_Golem_Attack_3
+  - first:
+      213: -4904393930298832327
+    second: Mon_Golem_Attack_4
+  - first:
+      213: 4046460124019534140
+    second: Mon_Golem_Attack_5
+  - first:
+      213: 8546545305139254711
+    second: Mon_Golem_Attack_6
+  - first:
+      213: -4185637160018070837
+    second: Mon_Golem_Attack_7
+  - first:
+      213: 3191350380298733991
+    second: Mon_Golem_Attack_8
+  - first:
+      213: -3885410594223905905
+    second: Mon_Golem_Attack_9
+  - first:
+      213: 451774802944086496
+    second: Mon_Golem_Attack_10
+  - first:
+      213: -6229488086037906584
+    second: Mon_Golem_Attack_11
+  - first:
+      213: -6225658289074677337
+    second: Mon_Golem_Hit
+  - first:
+      213: -1286047380272113496
+    second: Mon_Golem_Dead
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 170
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Mon_Golem_Run_0
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 835
+        width: 155
+        height: 158
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4b3f16507dcb8420800000000000000
+      internalID: 2633424289493105482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Golem_Run_1
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 835
+        width: 171
+        height: 158
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 028d63233806c23f0800000000000000
+      internalID: -924257706918356960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Golem_Run_2
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 835
+        width: 172
+        height: 158
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48b0e889aab93b8b0800000000000000
+      internalID: -5137591592893412476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Golem_Run_3
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 835
+        width: 163
+        height: 158
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3938621edee5ed260800000000000000
+      internalID: 7124236036324361107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Golem_Run_4
+      rect:
+        serializedVersion: 2
+        x: 937
+        y: 835
+        width: 171
+        height: 158
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fec57e779297fe50800000000000000
+      internalID: 6843099338172124917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Golem_Run_5
+      rect:
+        serializedVersion: 2
+        x: 1193
+        y: 835
+        width: 144
+        height: 158
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b93677a8f5fc5430800000000000000
+      internalID: 3773161036139870642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Golem_Attack_0
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 572
+        width: 181
+        height: 215
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99a80b2e1dba6a590800000000000000
+      internalID: -7663248797984585063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Golem_Attack_1
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 572
+        width: 138
+        height: 215
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5fd7ea49a5df4960800000000000000
+      internalID: 7588518820225474396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Golem_Attack_2
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 572
+        width: 218
+        height: 215
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fbbe32fcadb82350800000000000000
+      internalID: 5992247854712667124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Golem_Attack_3
+      rect:
+        serializedVersion: 2
+        x: 757
+        y: 572
+        width: 165
+        height: 215
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 342bf0f1a6f621af0800000000000000
+      internalID: -427156513068436925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Golem_Attack_4
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 572
+        width: 247
+        height: 215
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93ac4f974b710fbb0800000000000000
+      internalID: -4904393930298832327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Golem_Attack_5
+      rect:
+        serializedVersion: 2
+        x: 1244
+        y: 572
+        width: 152
+        height: 215
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c39a7f13b0ae72830800000000000000
+      internalID: 4046460124019534140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Golem_Attack_6
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 287
+        width: 214
+        height: 232
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b59b996cad6b9670800000000000000
+      internalID: 8546545305139254711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Golem_Attack_7
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 287
+        width: 223
+        height: 232
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc2b27eed21a9e5c0800000000000000
+      internalID: -4185637160018070837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Golem_Attack_8
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 287
+        width: 154
+        height: 232
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a9838b2344f94c20800000000000000
+      internalID: 3191350380298733991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Golem_Attack_9
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 287
+        width: 200
+        height: 232
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f83aebc76af341ac0800000000000000
+      internalID: -3885410594223905905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Golem_Attack_10
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 287
+        width: 240
+        height: 232
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e154f72ac6054600800000000000000
+      internalID: 451774802944086496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Golem_Attack_11
+      rect:
+        serializedVersion: 2
+        x: 1204
+        y: 287
+        width: 215
+        height: 232
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86bbe2b47996c89a0800000000000000
+      internalID: -6229488086037906584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Golem_Hit
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 73
+        width: 162
+        height: 178
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a9dcb265c40a99a0800000000000000
+      internalID: -6225658289074677337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Golem_Dead_00
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 73
+        width: 285
+        height: 178
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a81f8ea8ba072ee0800000000000000
+      internalID: -1286047380272113496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Golem_Dead_01
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 71
+        width: 285
+        height: 178
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea54a16e6645c4a469b9a46a4ab14af4
+      internalID: 1021384842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 9dd4cf607203c774c8c3aedaffbe575d
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (2)-Photoroom_0": 4891860280638934400
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (2)-Photoroom_1": -1599142642552678428
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (2)-Photoroom_10": 4135909408640526955
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (2)-Photoroom_11": -6538079010811686547
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (2)-Photoroom_12": 7826634514448136940
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (2)-Photoroom_13": 7140286050312272683
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (2)-Photoroom_14": 1105965182733502080
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (2)-Photoroom_15": 5400847607413803229
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (2)-Photoroom_16": 7089244425233508372
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (2)-Photoroom_17": 8926285473254758272
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (2)-Photoroom_18": 6141298111526078094
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (2)-Photoroom_19": 5740070014102926333
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (2)-Photoroom_2": 4284534685077278480
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (2)-Photoroom_20": -9168947765113165437
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (2)-Photoroom_21": -2707222230482681040
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (2)-Photoroom_22": -7913130077384803997
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (2)-Photoroom_23": 3038763308474609766
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (2)-Photoroom_24": -6139566715053876764
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (2)-Photoroom_25": 3066137110645378696
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (2)-Photoroom_26": 6382669504584712975
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (2)-Photoroom_27": -8876575375040209680
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (2)-Photoroom_28": 6843906200824386227
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (2)-Photoroom_29": -5036520219590978369
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (2)-Photoroom_3": 7164935766246911152
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (2)-Photoroom_30": -2867940183440348040
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (2)-Photoroom_31": -6756226281700010561
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (2)-Photoroom_32": 9075605289636244213
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (2)-Photoroom_4": -3144909553856063588
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (2)-Photoroom_5": -8528794665332710816
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (2)-Photoroom_6": 9197645176609970633
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (2)-Photoroom_7": 445456364979062790
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (2)-Photoroom_8": 3970202038730313961
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (2)-Photoroom_9": 998860370030560677
+      Mon_Golem_1: 1354828726559119595
+      Mon_Golem_10: -5010513051738615951
+      Mon_Golem_11: -8474991063227884062
+      Mon_Golem_12: 6821561042054216164
+      Mon_Golem_13: -846152794600770675
+      Mon_Golem_14: 8003796019089974997
+      Mon_Golem_15: 1605618262741463424
+      Mon_Golem_16: 5582490264700108944
+      Mon_Golem_17: -4418038232651301841
+      Mon_Golem_18: 1047075267662399932
+      Mon_Golem_19: -1904739490870743755
+      Mon_Golem_2: 5199707552203943687
+      Mon_Golem_20: -20041561730261
+      Mon_Golem_21: 1496096108925331539
+      Mon_Golem_22: -4409330595567190236
+      Mon_Golem_23: -3292745354737164208
+      Mon_Golem_3: 1361996712395048761
+      Mon_Golem_4: -1263136074703146581
+      Mon_Golem_5: 2959890727219272194
+      Mon_Golem_6: -5224017660609772551
+      Mon_Golem_7: -5978735412581447691
+      Mon_Golem_8: -4428656615762358414
+      Mon_Golem_9: -5741992844449606894
+      Mon_Golem_Attack_0: -7663248797984585063
+      Mon_Golem_Attack_1: 7588518820225474396
+      Mon_Golem_Attack_10: 451774802944086496
+      Mon_Golem_Attack_11: -6229488086037906584
+      Mon_Golem_Attack_2: 5992247854712667124
+      Mon_Golem_Attack_3: -427156513068436925
+      Mon_Golem_Attack_4: -4904393930298832327
+      Mon_Golem_Attack_5: 4046460124019534140
+      Mon_Golem_Attack_6: 8546545305139254711
+      Mon_Golem_Attack_7: -4185637160018070837
+      Mon_Golem_Attack_8: 3191350380298733991
+      Mon_Golem_Attack_9: -3885410594223905905
+      Mon_Golem_Dead_00: -1286047380272113496
+      Mon_Golem_Dead_01: 5808427989118738183
+      Mon_Golem_Hit: -6225658289074677337
+      Mon_Golem_Run_0: 2633424289493105482
+      Mon_Golem_Run_1: -924257706918356960
+      Mon_Golem_Run_2: -5137591592893412476
+      Mon_Golem_Run_3: 7124236036324361107
+      Mon_Golem_Run_4: 6843099338172124917
+      Mon_Golem_Run_5: 3773161036139870642
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

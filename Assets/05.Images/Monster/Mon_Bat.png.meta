@@ -1,0 +1,431 @@
+fileFormatVersion: 2
+guid: 331e6a7996b952c498f07876e81a3cc2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4258528658606380472
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_53 (3)-Photoroom_0"
+  - first:
+      213: 9111110640518944813
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_53 (3)-Photoroom_1"
+  - first:
+      213: 477252531865993956
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_53 (3)-Photoroom_2"
+  - first:
+      213: 6261855158584510439
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_53 (3)-Photoroom_3"
+  - first:
+      213: -7281815164987022054
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_53 (3)-Photoroom_4"
+  - first:
+      213: 1743682978614280549
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_53 (3)-Photoroom_5"
+  - first:
+      213: -6387031607944051662
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_53 (3)-Photoroom_6"
+  - first:
+      213: 5523958536565656040
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_53 (3)-Photoroom_7"
+  - first:
+      213: -1042469957205366231
+    second: Mon_Bat_0
+  - first:
+      213: 5159995749029766137
+    second: Mon_Bat_1
+  - first:
+      213: -5298479154863340115
+    second: Mon_Bat_2
+  - first:
+      213: -3263247603926038321
+    second: Mon_Bat_3
+  - first:
+      213: 6735359578608808235
+    second: Mon_Bat_4
+  - first:
+      213: -5040215058360639375
+    second: Mon_Bat_5
+  - first:
+      213: 2991420531350446059
+    second: Mon_Bat_6
+  - first:
+      213: -7130204592105344033
+    second: Mon_Bat_7
+  - first:
+      213: 7357281639401927433
+    second: Mon_Bat_8
+  - first:
+      213: -3348826884591435861
+    second: Mon_Bat_9
+  - first:
+      213: 534970286812030895
+    second: Mon_Bat_10
+  - first:
+      213: 4429228495223736488
+    second: Mon_Bat_11
+  - first:
+      213: 594934646583735302
+    second: Mon_Bat_Run_0
+  - first:
+      213: 7480466914625028131
+    second: Mon_Bat_Run_1
+  - first:
+      213: 3605126274472298558
+    second: Mon_Bat_Run_2
+  - first:
+      213: 6215372639593007950
+    second: Mon_Bat_Run_3
+  - first:
+      213: 1273544188849214913
+    second: Mon_Bat_Run_4
+  - first:
+      213: -5190849690270916884
+    second: Mon_Bat_Run_5
+  - first:
+      213: -4830487208517192425
+    second: Mon_Bat_Hit
+  - first:
+      213: 2401439921994193420
+    second: Mon_Bat_Dead
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 170
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Mon_Bat_Run_0
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 537
+        width: 180
+        height: 218
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6043232b8e1a14800800000000000000
+      internalID: 594934646583735302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Bat_Run_1
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 537
+        width: 161
+        height: 218
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32089409605ffc760800000000000000
+      internalID: 7480466914625028131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Bat_Run_2
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 537
+        width: 164
+        height: 218
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e384950fe3bf70230800000000000000
+      internalID: 3605126274472298558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Bat_Run_3
+      rect:
+        serializedVersion: 2
+        x: 761
+        y: 537
+        width: 157
+        height: 218
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4b8f993c70714650800000000000000
+      internalID: 6215372639593007950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Bat_Run_4
+      rect:
+        serializedVersion: 2
+        x: 991
+        y: 537
+        width: 164
+        height: 218
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c5de1631b98ca110800000000000000
+      internalID: 1273544188849214913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Bat_Run_5
+      rect:
+        serializedVersion: 2
+        x: 1219
+        y: 537
+        width: 167
+        height: 218
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cee94f085b566f7b0800000000000000
+      internalID: -5190849690270916884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Bat_Hit
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 281
+        width: 178
+        height: 185
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 715b3441a79a6fcb0800000000000000
+      internalID: -4830487208517192425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Bat_Dead
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 281
+        width: 193
+        height: 185
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0ad7ebb2e0a35120800000000000000
+      internalID: 2401439921994193420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5b5d2875e7d8d954c92df388406a862a
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Dead: 5523958536565656040
+      Flying 0: -4258528658606380472
+      Flying 1: 9111110640518944813
+      Flying 2: 477252531865993956
+      Flying 3: 6261855158584510439
+      Flying 4: -7281815164987022054
+      Flying 5: 1743682978614280549
+      Hit: -6387031607944051662
+      Mon_Bat_0: -1042469957205366231
+      Mon_Bat_1: 5159995749029766137
+      Mon_Bat_10: 534970286812030895
+      Mon_Bat_11: 4429228495223736488
+      Mon_Bat_2: -5298479154863340115
+      Mon_Bat_3: -3263247603926038321
+      Mon_Bat_4: 6735359578608808235
+      Mon_Bat_5: -5040215058360639375
+      Mon_Bat_6: 2991420531350446059
+      Mon_Bat_7: -7130204592105344033
+      Mon_Bat_8: 7357281639401927433
+      Mon_Bat_9: -3348826884591435861
+      Mon_Bat_Dead: 2401439921994193420
+      Mon_Bat_Hit: -4830487208517192425
+      Mon_Bat_Run_0: 594934646583735302
+      Mon_Bat_Run_1: 7480466914625028131
+      Mon_Bat_Run_2: 3605126274472298558
+      Mon_Bat_Run_3: 6215372639593007950
+      Mon_Bat_Run_4: 1273544188849214913
+      Mon_Bat_Run_5: -5190849690270916884
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

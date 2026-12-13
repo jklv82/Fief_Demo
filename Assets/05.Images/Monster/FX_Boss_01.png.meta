@@ -1,0 +1,1372 @@
+fileFormatVersion: 2
+guid: 887d2eff768c36448965a195286faed5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8290829031063724786
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_0"
+  - first:
+      213: -3043286805687635484
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_1"
+  - first:
+      213: 4263931440071749327
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_2"
+  - first:
+      213: 8905495374918655987
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_3"
+  - first:
+      213: 4148079231634745934
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_4"
+  - first:
+      213: 6193210109492993799
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_5"
+  - first:
+      213: -1648667292701332042
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_6"
+  - first:
+      213: -73953425569498215
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_7"
+  - first:
+      213: -4472763714326997810
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_8"
+  - first:
+      213: -6612576077677553317
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_9"
+  - first:
+      213: -6746413056769591340
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_10"
+  - first:
+      213: 1913342265658979933
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_11"
+  - first:
+      213: -5049685788536409731
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_12"
+  - first:
+      213: -4651923966449088887
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_13"
+  - first:
+      213: -7324376232821555063
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_14"
+  - first:
+      213: 4690956994777428669
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_15"
+  - first:
+      213: 5691179052656805213
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_16"
+  - first:
+      213: -4355039813294746272
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_17"
+  - first:
+      213: 4989270084051396721
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_18"
+  - first:
+      213: 1306361421417880597
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_19"
+  - first:
+      213: -2534930872064884526
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_20"
+  - first:
+      213: 5049231271931992707
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_21"
+  - first:
+      213: 7617370374837508576
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_22"
+  - first:
+      213: 3019481088674221371
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_23"
+  - first:
+      213: -3476280409043659612
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_24"
+  - first:
+      213: 1868275872629104481
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_25"
+  - first:
+      213: 3490555445339523777
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_26"
+  - first:
+      213: -4579082127926321334
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_27"
+  - first:
+      213: 7110521633798154120
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_28"
+  - first:
+      213: 1672551811920832116
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_29"
+  - first:
+      213: -2436770694773077914
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_30"
+  - first:
+      213: -1499589696269793178
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_31"
+  - first:
+      213: 3187009729087885449
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_32"
+  - first:
+      213: 9222965641029681326
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_33"
+  - first:
+      213: 5172357948586934550
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_34"
+  - first:
+      213: 6275837022961452499
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_35"
+  - first:
+      213: 4900512703308907520
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_36"
+  - first:
+      213: -379892677435666682
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_37"
+  - first:
+      213: 305509660036114540
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_38"
+  - first:
+      213: 9044262384894838205
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_39"
+  - first:
+      213: -7654486367171977354
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_40"
+  - first:
+      213: 5234562540580010070
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_41"
+  - first:
+      213: 1336886053030827834
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_42"
+  - first:
+      213: 8043500894062129724
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_43"
+  - first:
+      213: -9012371076259937434
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_44"
+  - first:
+      213: -2048600076563655540
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_45"
+  - first:
+      213: 1047713189163091711
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_46"
+  - first:
+      213: -3611825477633382770
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_47"
+  - first:
+      213: 481234406901377611
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_48"
+  - first:
+      213: -3721458941964943454
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_49"
+  - first:
+      213: 730747932176066057
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_50"
+  - first:
+      213: -1932068522827548593
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_51"
+  - first:
+      213: -2112869972938249423
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_52"
+  - first:
+      213: 608193548482628258
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_53"
+  - first:
+      213: -176973554966435860
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_54"
+  - first:
+      213: 6241613735576503716
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_55"
+  - first:
+      213: -7407074065895056611
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_56"
+  - first:
+      213: 9168805325102469323
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_57"
+  - first:
+      213: 4125975435548596810
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_58"
+  - first:
+      213: -4657191547919111732
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_59"
+  - first:
+      213: 4138676313777980548
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_60"
+  - first:
+      213: -8796617569452028390
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_61"
+  - first:
+      213: 1212902501849139661
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_62"
+  - first:
+      213: 1260550281962132867
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_63"
+  - first:
+      213: -5649059956250747103
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_64"
+  - first:
+      213: 4377873733653600154
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_65"
+  - first:
+      213: -3188233922037515328
+    second: FX_Troll_RockThrow_00
+  - first:
+      213: -2922306678803791343
+    second: FX_Troll_RockThrow_01
+  - first:
+      213: -8627659687152496785
+    second: FX_Troll_RockThrow_02
+  - first:
+      213: 7051593105010923131
+    second: FX_Troll_RockThrow_03
+  - first:
+      213: -8834908715709955303
+    second: FX_Troll_RockThrow_04
+  - first:
+      213: 2717011388891380338
+    second: FX_Troll_RockThrow_05
+  - first:
+      213: -4030306279881734440
+    second: FX_Troll_RockThrow_06
+  - first:
+      213: -1599634261072305961
+    second: FX_Troll_GroundSlam_00
+  - first:
+      213: 784472842217803265
+    second: FX_Troll_GroundSlam_01
+  - first:
+      213: 8683230863268667540
+    second: FX_Troll_GroundSlam_02
+  - first:
+      213: -7905209598020357208
+    second: FX_Troll_GroundSlam_03
+  - first:
+      213: -7165089306707233443
+    second: FX_Troll_GroundSlam_04
+  - first:
+      213: -4823931526313794636
+    second: FX_Troll_GroundSlam_05
+  - first:
+      213: 3318555648825472247
+    second: FX_Troll_GroundSlam_06
+  - first:
+      213: 134554020691224059
+    second: FX_Troll_GroundSlam_07
+  - first:
+      213: -6225248029206545196
+    second: FX_Troll_Charge_00
+  - first:
+      213: 7686431755111768620
+    second: FX_Troll_Charge_01
+  - first:
+      213: 5907066838853286146
+    second: FX_Troll_Charge_02
+  - first:
+      213: 3724529221703006230
+    second: FX_Troll_Charge_03
+  - first:
+      213: 1856539465440449280
+    second: FX_Troll_Charge_04
+  - first:
+      213: -1177093833863371991
+    second: FX_Troll_Charge_05
+  - first:
+      213: 5918987231825530125
+    second: FX_Troll_Charge_06
+  - first:
+      213: 3957286261184544206
+    second: FX_Troll_Charge_07
+  - first:
+      213: 8842825539561149837
+    second: FX_Troll_Charge_08
+  - first:
+      213: 6356475286638451879
+    second: FX_Troll_Charge_09
+  - first:
+      213: -5342899013693769930
+    second: FX_Troll_Charge_10
+  - first:
+      213: -8401498636139793762
+    second: FX_Troll_Charge_11
+  - first:
+      213: -540779398187638446
+    second: FX_Troll_Charge_12
+  - first:
+      213: 6249415595220687179
+    second: FX_Troll_Charge_13
+  - first:
+      213: 2295651840855035938
+    second: FX_Troll_Charge_14
+  - first:
+      213: 4782041356413365879
+    second: FX_Troll_Charge_15
+  - first:
+      213: -3260292344663056589
+    second: FX_Troll_Charge_16
+  - first:
+      213: -653438883802083460
+    second: FX_Troll_Charge_17
+  - first:
+      213: -1486057150895255882
+    second: FX_Troll_Charge_18
+  - first:
+      213: 8888360411485199628
+    second: FX_Troll_ShockWave_00
+  - first:
+      213: -7375465184206533092
+    second: FX_Troll_ShockWave_01
+  - first:
+      213: 7568047181245318121
+    second: FX_Troll_ShockWave_02
+  - first:
+      213: 354955787228656409
+    second: FX_Troll_ShockWave_03
+  - first:
+      213: 1098260588828194446
+    second: FX_Troll_ShockWave_04
+  - first:
+      213: -8365377733057780346
+    second: FX_Troll_ShockWave_05
+  - first:
+      213: -8137600388469102159
+    second: FX_Troll_ShockWave_06
+  - first:
+      213: 1076520018449261552
+    second: FX_Troll_ShockWave_07
+  - first:
+      213: 2768846034951744919
+    second: FX_Troll_ShockWave_08
+  - first:
+      213: -7639430259039634765
+    second: FX_Troll_ShockWave_09
+  - first:
+      213: 5538388539547746979
+    second: FX_Troll_ShockWave_10
+  - first:
+      213: -4321177108361405436
+    second: FX_Troll_ShockWave_11
+  - first:
+      213: -3128615096742141699
+    second: FX_Troll_ShockWave_12
+  - first:
+      213: -4210440509628200913
+    second: FX_Troll_ShockWave_13
+  - first:
+      213: 6560173938127108703
+    second: FX_Troll_ShockWave_14
+  - first:
+      213: -8855656813081677384
+    second: FX_Troll_ShockWave_15
+  - first:
+      213: 945724260607609588
+    second: FX_Troll_ShockWave_16
+  - first:
+      213: 4755806833887151378
+    second: FX_Troll_Enrage_00
+  - first:
+      213: -111169424841370799
+    second: FX_Troll_Enrage_01
+  - first:
+      213: 2524442439546533033
+    second: FX_Troll_Enrage_02
+  - first:
+      213: 6423555887519226697
+    second: FX_Troll_Enrage_03
+  - first:
+      213: 5032177735207526659
+    second: FX_Troll_Enrage_04
+  - first:
+      213: -6532146690740586284
+    second: FX_Troll_Enrage_05
+  - first:
+      213: -2910159259054513556
+    second: FX_Troll_Enrage_06
+  - first:
+      213: 2501490122586466689
+    second: FX_Troll_ClubSlam_00
+  - first:
+      213: 224637063408655165
+    second: FX_Troll_ClubSlam_01
+  - first:
+      213: 7872952036550948889
+    second: FX_Troll_ClubSlam_02
+  - first:
+      213: -365333923901632045
+    second: FX_Troll_ClubSlam_03
+  - first:
+      213: -1224755621951657731
+    second: FX_Troll_ClubSlam_04
+  - first:
+      213: 8101880195248134769
+    second: FX_Troll_ClubSlam_05
+  - first:
+      213: -1309306528872982562
+    second: FX_Troll_ClubSlam_06
+  - first:
+      213: -6832842445070159712
+    second: FX_Troll_ClubSlam_07
+  - first:
+      213: 1974871720398775919
+    second: FX_Troll_Enrage_07
+  - first:
+      213: 709473638679120830
+    second: FX_Troll_Enrage_08
+  - first:
+      213: -1939978607061223904
+    second: FX_Troll_Enrage_09
+  - first:
+      213: -1069332098234320219
+    second: FX_Troll_Enrage_10
+  - first:
+      213: -466593808610617892
+    second: FX_Troll_Enrage_11
+  - first:
+      213: 8818968796540634277
+    second: FX_Troll_Enrage_12
+  - first:
+      213: -7797119149548061501
+    second: FX_Troll_Enrage_13
+  - first:
+      213: -7756051381816431741
+    second: FX_Troll_ClubSlam_08
+  - first:
+      213: 5464691009236526652
+    second: FX_Troll_ClubSlam_09
+  - first:
+      213: -2893977336795641324
+    second: FX_Troll_ClubSlam_10
+  - first:
+      213: 8097937502290676557
+    second: FX_Troll_ClubSlam_11
+  - first:
+      213: -3309465410820016347
+    second: FX_Troll_ClubSlam_12
+  - first:
+      213: -2969877151147929708
+    second: FX_Troll_ClubSlam_13
+  - first:
+      213: -7325352716242545108
+    second: FX_Troll_ClubSlam_14
+  - first:
+      213: -5029197007239594933
+    second: FX_Troll_Regen_00
+  - first:
+      213: 1109522996522231499
+    second: FX_Troll_Regen_01
+  - first:
+      213: 8211788285640148063
+    second: FX_Troll_Regen_02
+  - first:
+      213: 2233637253125867942
+    second: FX_Troll_Regen_03
+  - first:
+      213: 2409975051562245613
+    second: FX_Troll_Extra_00
+  - first:
+      213: 5893263968197478825
+    second: FX_Troll_Extra_01
+  - first:
+      213: -9170331926110653854
+    second: FX_Troll_Extra_02
+  - first:
+      213: 5812745317804651178
+    second: FX_Troll_Extra_03
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: FX_Troll_RockThrow_00
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 847
+        width: 87
+        height: 63
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cb7a10d32e11c3d0800000000000000
+      internalID: -3188233922037515328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FX_Troll_RockThrow_01
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 847
+        width: 103
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11206250f81e177d0800000000000000
+      internalID: -2922306678803791343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FX_Troll_RockThrow_02
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 833
+        width: 150
+        height: 97
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6f4150d935644880800000000000000
+      internalID: -8627659687152496785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FX_Troll_RockThrow_04
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 806
+        width: 183
+        height: 99
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d0ad326d15fcc9e0800000000000000
+      internalID: -1599634261072305961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FX_Troll_RockThrow_05
+      rect:
+        serializedVersion: 2
+        x: 964
+        y: 809
+        width: 231
+        height: 111
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10e4558c4e103ea00800000000000000
+      internalID: 784472842217803265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FX_Troll_RockThrow_06
+      rect:
+        serializedVersion: 2
+        x: 1203
+        y: 808
+        width: 224
+        height: 163
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49066d3e678018870800000000000000
+      internalID: 8683230863268667540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FX_Troll_ClubSlam00
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 597
+        width: 122
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dc717476e97b99a0800000000000000
+      internalID: -6225248029206545196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FX_Troll_ClubSlam01
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 598
+        width: 132
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2228b1f4f0bbaa60800000000000000
+      internalID: 7686431755111768620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FX_Troll_ClubSlam02
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 597
+        width: 133
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 209f6523efd1af150800000000000000
+      internalID: 5907066838853286146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FX_Troll_ClubSlam03
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 597
+        width: 121
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6187b2ff79f20b330800000000000000
+      internalID: 3724529221703006230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FX_Troll_ClubSlam04
+      rect:
+        serializedVersion: 2
+        x: 573
+        y: 599
+        width: 136
+        height: 203
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0035215bec0c3c910800000000000000
+      internalID: 1856539465440449280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FX_Troll_Fx_Swing_03
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 569
+        width: 119
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0d5832a3bcc95b70800000000000000
+      internalID: 8888360411485199628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FX_Troll_Fx_Swing_04
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 557
+        width: 140
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1ecb1aed7515a990800000000000000
+      internalID: -7375465184206533092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FX_Troll_Fx_Swing_05
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 540
+        width: 184
+        height: 186
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e3068960da170960800000000000000
+      internalID: 7568047181245318121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FX_Troll_Fx_Swing_06
+      rect:
+        serializedVersion: 2
+        x: 1179
+        y: 526
+        width: 274
+        height: 218
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 913bbb8686e0de400800000000000000
+      internalID: 354955787228656409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FX_Troll_Enrage_00
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 294
+        width: 113
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 215083a3e15000240800000000000000
+      internalID: 4755806833887151378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FX_Troll_Enrage_01
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 291
+        width: 138
+        height: 135
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15312724ffb057ef0800000000000000
+      internalID: -111169424841370799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FX_Troll_Enrage_02
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 288
+        width: 118
+        height: 161
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a47711160f980320800000000000000
+      internalID: 2524442439546533033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FX_Troll_Enrage_03
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 289
+        width: 131
+        height: 176
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94bd376db0e052950800000000000000
+      internalID: 6423555887519226697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FX_Troll_Regen_00
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 297
+        width: 102
+        height: 137
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4cb60eb7f3b43ab0800000000000000
+      internalID: -5029197007239594933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FX_Troll_Regen_01
+      rect:
+        serializedVersion: 2
+        x: 906
+        y: 300
+        width: 122
+        height: 161
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f548b4810f126f170800000000000000
+      internalID: 8211788285640148063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FX_Troll_Regen_03
+      rect:
+        serializedVersion: 2
+        x: 1196
+        y: 288
+        width: 205
+        height: 194
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a985a55f397ffe10800000000000000
+      internalID: 2233637253125867942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FX_Troll_RockThrow_03
+      rect:
+        serializedVersion: 2
+        x: 517
+        y: 826
+        width: 188
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d3ab151076ede94286b865882834270
+      internalID: 7051593105010923131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FX_Troll_Enrage_04
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 291
+        width: 131
+        height: 182
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a965711ea1c7c64f882226d1c4dde0b
+      internalID: 5032177735207526659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FX_Troll_Regen_02
+      rect:
+        serializedVersion: 2
+        x: 1052
+        y: 289
+        width: 130
+        height: 179
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 57a8af7e85c326d429dc0211a96678b7
+      internalID: 986634049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FX_Troll_Fx_Swing_00
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 495
+        width: 152
+        height: 83
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: acd5a2f4be6e8364baab7377e2eed788
+      internalID: -1344767864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FX_Troll_Fx_Swing_01
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 491
+        width: 183
+        height: 83
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7e61f5205267574ba82faf6c073f5be
+      internalID: 678117009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FX_Troll_Fx_Swing_02
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 491
+        width: 255
+        height: 83
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de421f3d5b06f184786efd2adf64814a
+      internalID: 1907586930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_0": -8290829031063724786
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_1": -3043286805687635484
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_10": -6746413056769591340
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_11": 1913342265658979933
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_12": -5049685788536409731
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_13": -4651923966449088887
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_14": -7324376232821555063
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_15": 4690956994777428669
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_16": 5691179052656805213
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_17": -4355039813294746272
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_18": 4989270084051396721
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_19": 1306361421417880597
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_2": 4263931440071749327
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_20": -2534930872064884526
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_21": 5049231271931992707
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_22": 7617370374837508576
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_23": 3019481088674221371
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_24": -3476280409043659612
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_25": 1868275872629104481
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_26": 3490555445339523777
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_27": -4579082127926321334
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_28": 7110521633798154120
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_29": 1672551811920832116
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_3": 8905495374918655987
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_30": -2436770694773077914
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_31": -1499589696269793178
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_32": 3187009729087885449
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_33": 9222965641029681326
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_34": 5172357948586934550
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_35": 6275837022961452499
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_36": 4900512703308907520
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_37": -379892677435666682
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_38": 305509660036114540
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_39": 9044262384894838205
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_4": 4148079231634745934
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_40": -7654486367171977354
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_41": 5234562540580010070
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_42": 1336886053030827834
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_43": 8043500894062129724
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_44": -9012371076259937434
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_45": -2048600076563655540
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_46": 1047713189163091711
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_47": -3611825477633382770
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_48": 481234406901377611
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_49": -3721458941964943454
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_5": 6193210109492993799
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_50": 730747932176066057
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_51": -1932068522827548593
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_52": -2112869972938249423
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_53": 608193548482628258
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_54": -176973554966435860
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_55": 6241613735576503716
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_56": -7407074065895056611
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_57": 9168805325102469323
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_58": 4125975435548596810
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_59": -4657191547919111732
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_6": -1648667292701332042
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_60": 4138676313777980548
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_61": -8796617569452028390
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_62": 1212902501849139661
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_63": 1260550281962132867
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_64": -5649059956250747103
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_65": 4377873733653600154
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_7": -73953425569498215
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_8": -4472763714326997810
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (3)-Photoroom_9": -6612576077677553317
+      ClubSlam: -6225248029206545196
+      FX_Boss_01_0: -618387459
+      FX_Troll_Charge_05: -1177093833863371991
+      FX_Troll_Charge_06: 5918987231825530125
+      FX_Troll_Charge_07: 3957286261184544206
+      FX_Troll_Charge_08: 8842825539561149837
+      FX_Troll_Charge_09: 6356475286638451879
+      FX_Troll_Charge_10: -5342899013693769930
+      FX_Troll_Charge_11: -8401498636139793762
+      FX_Troll_Charge_12: -540779398187638446
+      FX_Troll_Charge_13: 6249415595220687179
+      FX_Troll_Charge_14: 2295651840855035938
+      FX_Troll_Charge_15: 4782041356413365879
+      FX_Troll_Charge_16: -3260292344663056589
+      FX_Troll_Charge_17: -653438883802083460
+      FX_Troll_Charge_18: -1486057150895255882
+      FX_Troll_ClubSlam00: -6225248029206545196
+      FX_Troll_ClubSlam01: 7686431755111768620
+      FX_Troll_ClubSlam02: 5907066838853286146
+      FX_Troll_ClubSlam03: 3724529221703006230
+      FX_Troll_ClubSlam04: 1856539465440449280
+      FX_Troll_ClubSlam_00: 2501490122586466689
+      FX_Troll_ClubSlam_01: 7872952036550948889
+      FX_Troll_ClubSlam_03: -365333923901632045
+      FX_Troll_ClubSlam_08: -7756051381816431741
+      FX_Troll_ClubSlam_09: 5464691009236526652
+      FX_Troll_ClubSlam_10: -2893977336795641324
+      FX_Troll_ClubSlam_11: 8097937502290676557
+      FX_Troll_ClubSlam_12: -3309465410820016347
+      FX_Troll_ClubSlam_13: -2969877151147929708
+      FX_Troll_ClubSlam_14: -7325352716242545108
+      FX_Troll_Enrage_00: 4755806833887151378
+      FX_Troll_Enrage_01: -111169424841370799
+      FX_Troll_Enrage_02: 2524442439546533033
+      FX_Troll_Enrage_03: 6423555887519226697
+      FX_Troll_Enrage_04: 5032177735207526659
+      FX_Troll_Enrage_05: -6532146690740586284
+      FX_Troll_Enrage_06: -2910159259054513556
+      FX_Troll_Enrage_07: 1974871720398775919
+      FX_Troll_Enrage_08: 709473638679120830
+      FX_Troll_Enrage_09: -1939978607061223904
+      FX_Troll_Enrage_10: -1069332098234320219
+      FX_Troll_Enrage_11: -466593808610617892
+      FX_Troll_Enrage_12: 8818968796540634277
+      FX_Troll_Enrage_13: -7797119149548061501
+      FX_Troll_Extra_00: 2409975051562245613
+      FX_Troll_Extra_01: 5893263968197478825
+      FX_Troll_Extra_02: -9170331926110653854
+      FX_Troll_Extra_03: 5812745317804651178
+      FX_Troll_Fx_Swing_00: -1344767864
+      FX_Troll_Fx_Swing_01: 678117009
+      FX_Troll_Fx_Swing_02: 1907586930
+      FX_Troll_Fx_Swing_03: 8888360411485199628
+      FX_Troll_Fx_Swing_04: -7375465184206533092
+      FX_Troll_Fx_Swing_05: 7568047181245318121
+      FX_Troll_Fx_Swing_06: 354955787228656409
+      FX_Troll_GroundSlam_03: -7905209598020357208
+      FX_Troll_GroundSlam_04: -7165089306707233443
+      FX_Troll_GroundSlam_05: -4823931526313794636
+      FX_Troll_GroundSlam_06: 3318555648825472247
+      FX_Troll_GroundSlam_07: 134554020691224059
+      FX_Troll_Regen_00: -5029197007239594933
+      FX_Troll_Regen_01: 8211788285640148063
+      FX_Troll_Regen_02: 986634049
+      FX_Troll_Regen_03: 2233637253125867942
+      FX_Troll_RockThrow_00: -3188233922037515328
+      FX_Troll_RockThrow_01: -2922306678803791343
+      FX_Troll_RockThrow_02: -8627659687152496785
+      FX_Troll_RockThrow_03: 7051593105010923131
+      FX_Troll_RockThrow_04: -1599634261072305961
+      FX_Troll_RockThrow_05: 784472842217803265
+      FX_Troll_RockThrow_06: 8683230863268667540
+      FX_Troll_ShockWave_04: 1098260588828194446
+      FX_Troll_ShockWave_05: -8365377733057780346
+      FX_Troll_ShockWave_06: -8137600388469102159
+      FX_Troll_ShockWave_07: 1076520018449261552
+      FX_Troll_ShockWave_08: 2768846034951744919
+      FX_Troll_ShockWave_09: -7639430259039634765
+      FX_Troll_ShockWave_10: 5538388539547746979
+      FX_Troll_ShockWave_11: -4321177108361405436
+      FX_Troll_ShockWave_12: -3128615096742141699
+      FX_Troll_ShockWave_13: -4210440509628200913
+      FX_Troll_ShockWave_14: 6560173938127108703
+      FX_Troll_ShockWave_15: -8855656813081677384
+      FX_Troll_ShockWave_16: 945724260607609588
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

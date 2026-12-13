@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5d83ebe590c52c43bde926c5601cc5c, type: 3}
+  m_Name: ITem_01
+  m_EditorClassIdentifier: 
+  itemID: ITem_01
+  itemName: "\uACE8\uB4DC"
+  itemType: 0
+  value: 20
+  dropRates:
+  - rank: 0
+    chance: 10
+  - rank: 1
+    chance: 40
+  - rank: 2
+    chance: 40
+  - rank: 3
+    chance: 10
+  Duration: 0
+  Radius: 0
+  itemPrefab: {fileID: 4808981614200577722, guid: d2ac9dc5e8d13b8498d1fce3bda4bdd5, type: 3}

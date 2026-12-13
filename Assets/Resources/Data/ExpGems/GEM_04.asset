@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 60c431a037f87074dab9765d2909cff7, type: 3}
+  m_Name: GEM_04
+  m_EditorClassIdentifier: 
+  gemID: GEM_04
+  gemName: "\uB178\uB780\uC0C9\uC5D0\uB108\uC9C0"
+  gemType: 3
+  expAmount: 20
+  dropRates:
+  - rank: 1
+    chance: 30
+  - rank: 2
+    chance: 70
+  gemPrefab: {fileID: 2273654063481454463, guid: 30823c067a7a4924e9893d9179475ec2, type: 3}

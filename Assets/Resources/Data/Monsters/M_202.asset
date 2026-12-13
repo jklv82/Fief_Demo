@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ad4c67ca429475345af85a05c7fdf68b, type: 3}
+  m_Name: M_202
+  m_EditorClassIdentifier: 
+  enemyID: M_202
+  enemyName: "\uB09C\uD3ED\uD55C \uD2B8\uB864"
+  spriteType: 11
+  myRank: 2
+  health: 1200
+  speed: 1.2
+  isEnemy: 1
+  damage: 22
+  isStatic: 0
+  spriteScale: 1.8
+  score: 600
+  isBoss: 1
+  info: "\uBE60\uB978 \uCD94\uACA9 \uBCF4\uC2A4"
+  enemyPrefab: {fileID: 3433576570403720986, guid: 33e8f2e5ad5aa7640b011f611f4d5a08, type: 3}
+  behaviorId: Bh_BossPattern
+  projectileId: 
+  patternGroupId: TrollPattern

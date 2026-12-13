@@ -1,0 +1,999 @@
+fileFormatVersion: 2
+guid: e73305a69548ec24ea029c9ff80ee0a9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5513886109925432631
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (1)-Photoroom_0"
+  - first:
+      213: -7445362941097780613
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (1)-Photoroom_1"
+  - first:
+      213: 9035138724022458593
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (1)-Photoroom_2"
+  - first:
+      213: -479869019734866101
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (1)-Photoroom_3"
+  - first:
+      213: -755938662712608617
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (1)-Photoroom_4"
+  - first:
+      213: 89868949468529139
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (1)-Photoroom_5"
+  - first:
+      213: -2018527752128242723
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (1)-Photoroom_6"
+  - first:
+      213: -4103861519007704080
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (1)-Photoroom_7"
+  - first:
+      213: -2102397427115329592
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (1)-Photoroom_8"
+  - first:
+      213: 1536459118384032240
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (1)-Photoroom_9"
+  - first:
+      213: 1958813258703298476
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (1)-Photoroom_10"
+  - first:
+      213: -5048134659254048080
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (1)-Photoroom_11"
+  - first:
+      213: -3087794679690164706
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (1)-Photoroom_12"
+  - first:
+      213: 4035430661671440327
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (1)-Photoroom_13"
+  - first:
+      213: -6940755700276960390
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (1)-Photoroom_14"
+  - first:
+      213: -3864795961959856742
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (1)-Photoroom_15"
+  - first:
+      213: -5041581236661831793
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (1)-Photoroom_16"
+  - first:
+      213: -7699081404727385612
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (1)-Photoroom_17"
+  - first:
+      213: 6681318141637649160
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (1)-Photoroom_18"
+  - first:
+      213: 6486086137628955507
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (1)-Photoroom_19"
+  - first:
+      213: -6960963134141627941
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (1)-Photoroom_20"
+  - first:
+      213: 215642264302996452
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (1)-Photoroom_21"
+  - first:
+      213: -2476959465104426718
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (1)-Photoroom_22"
+  - first:
+      213: -181530677111874465
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (1)-Photoroom_23"
+  - first:
+      213: 215306364590563346
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (1)-Photoroom_24"
+  - first:
+      213: -1825743559648604565
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (1)-Photoroom_25"
+  - first:
+      213: -9075901165272908463
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (1)-Photoroom_26"
+  - first:
+      213: -9010141962584701793
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (1)-Photoroom_27"
+  - first:
+      213: -2704152938198878809
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (1)-Photoroom_28"
+  - first:
+      213: -7459587205530563574
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (1)-Photoroom_29"
+  - first:
+      213: 6324898127329635423
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (1)-Photoroom_30"
+  - first:
+      213: 156857746419041456
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (1)-Photoroom_31"
+  - first:
+      213: 8148673790252170400
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (1)-Photoroom_32"
+  - first:
+      213: 2581032932904413477
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (1)-Photoroom_33"
+  - first:
+      213: 4922264181441959562
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (1)-Photoroom_34"
+  - first:
+      213: 4642273799151390747
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (1)-Photoroom_35"
+  - first:
+      213: -5494622470025676652
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (1)-Photoroom_36"
+  - first:
+      213: 4416870737425067963
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (1)-Photoroom_37"
+  - first:
+      213: -4403575715347073511
+    second: Mon_Troll_0
+  - first:
+      213: -3878574439145444026
+    second: Mon_Troll_1
+  - first:
+      213: 7779585701465662061
+    second: Mon_Troll_2
+  - first:
+      213: -8219316332726833592
+    second: Mon_Troll_3
+  - first:
+      213: 1075143002414588491
+    second: Mon_Troll_4
+  - first:
+      213: 2219738230988089059
+    second: Mon_Troll_5
+  - first:
+      213: -8554984295978302268
+    second: Mon_Troll_6
+  - first:
+      213: -3026074995648532132
+    second: Mon_Troll_7
+  - first:
+      213: 6692185357321378861
+    second: Mon_Troll_8
+  - first:
+      213: -7615218583231215793
+    second: Mon_Troll_9
+  - first:
+      213: 380340825075028347
+    second: Mon_Troll_10
+  - first:
+      213: -2892594862180596840
+    second: Mon_Troll_11
+  - first:
+      213: 122052587507013742
+    second: Mon_Troll_12
+  - first:
+      213: -4529595110701200539
+    second: Mon_Troll_13
+  - first:
+      213: -3630590393429084831
+    second: Mon_Troll_14
+  - first:
+      213: 3202162736399512105
+    second: Mon_Troll_15
+  - first:
+      213: 5261138515308863760
+    second: Mon_Troll_16
+  - first:
+      213: 4745493508123658850
+    second: Mon_Troll_17
+  - first:
+      213: -1065880887775472736
+    second: Mon_Troll_18
+  - first:
+      213: 7893524036766826676
+    second: Mon_Troll_19
+  - first:
+      213: -8605698864892425883
+    second: Mon_Troll_20
+  - first:
+      213: 3241111514374677173
+    second: Mon_Troll_21
+  - first:
+      213: -9057713103984937072
+    second: Mon_Troll_22
+  - first:
+      213: 4619446355047860937
+    second: Mon_Troll_23
+  - first:
+      213: 8756004465859017709
+    second: Mon_Troll_Run_0
+  - first:
+      213: 7419343131805414054
+    second: Mon_Troll_Run_1
+  - first:
+      213: -3543180723503393440
+    second: Mon_Troll_Run_2
+  - first:
+      213: -8102742703380762919
+    second: Mon_Troll_Run_3
+  - first:
+      213: 4754658535148218890
+    second: Mon_Troll_Run_4
+  - first:
+      213: 3061208261991244242
+    second: Mon_Troll_Run_5
+  - first:
+      213: -5176307871589337337
+    second: Mon_Troll_Attack_0
+  - first:
+      213: 1188970058848323405
+    second: Mon_Troll_Attack_1
+  - first:
+      213: -1549626068554311852
+    second: Mon_Troll_Attack_2
+  - first:
+      213: 6954915367935019805
+    second: Mon_Troll_Attack_3
+  - first:
+      213: 2302092368131965526
+    second: Mon_Troll_Attack_4
+  - first:
+      213: 8338786417688315583
+    second: Mon_Troll_Attack_5
+  - first:
+      213: -5725814902533925
+    second: Mon_Troll_Attack_6
+  - first:
+      213: -6103287443243683371
+    second: Mon_Troll_Attack_7
+  - first:
+      213: -566842056873306956
+    second: Mon_Troll_Attack_8
+  - first:
+      213: 787717577209283813
+    second: Mon_Troll_Attack_9
+  - first:
+      213: 7860110344014386261
+    second: Mon_Troll_Attack_10
+  - first:
+      213: 6872961048575479670
+    second: Mon_Troll_Attack_11
+  - first:
+      213: 9095480621842571945
+    second: Mon_Troll_Hit
+  - first:
+      213: 4205035447705435334
+    second: Mon_Troll_Dead
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 170
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Mon_Troll_Run_0
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 853
+        width: 202
+        height: 166
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: debb24f9ba3938970800000000000000
+      internalID: 8756004465859017709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Troll_Run_1
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 853
+        width: 192
+        height: 166
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a2fefdd44dc6f660800000000000000
+      internalID: 7419343131805414054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Troll_Run_2
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 853
+        width: 190
+        height: 166
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 065919097e714dec0800000000000000
+      internalID: -3543180723503393440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Troll_Run_3
+      rect:
+        serializedVersion: 2
+        x: 799
+        y: 853
+        width: 189
+        height: 166
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dee99201764d8f80800000000000000
+      internalID: -8102742703380762919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Troll_Run_4
+      rect:
+        serializedVersion: 2
+        x: 1031
+        y: 853
+        width: 182
+        height: 166
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0ae9c71fb0fbf140800000000000000
+      internalID: 4754658535148218890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Troll_Run_5
+      rect:
+        serializedVersion: 2
+        x: 1257
+        y: 853
+        width: 189
+        height: 166
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d1aa7ff1b89b7a20800000000000000
+      internalID: 3061208261991244242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Troll_Attack_0
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 623
+        width: 160
+        height: 198
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 707fbd18a6f0a28b0800000000000000
+      internalID: -5176307871589337337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Troll_Attack_1
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 623
+        width: 178
+        height: 198
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d47ca3618f1108010800000000000000
+      internalID: 1188970058848323405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Troll_Attack_2
+      rect:
+        serializedVersion: 2
+        x: 681
+        y: 623
+        width: 282
+        height: 198
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45792290d4f9e7ae0800000000000000
+      internalID: -1549626068554311852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Troll_Attack_3
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 623
+        width: 276
+        height: 198
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1b0cacada2d48060800000000000000
+      internalID: 6954915367935019805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Troll_Attack_4
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 427
+        width: 209
+        height: 145
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 652c4a2dfcca2ff10800000000000000
+      internalID: 2302092368131965526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Troll_Attack_5
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 427
+        width: 218
+        height: 145
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb60a2ce01259b370800000000000000
+      internalID: 8338786417688315583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Troll_Attack_6
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 427
+        width: 201
+        height: 145
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd05fa4d668abeff0800000000000000
+      internalID: -5725814902533925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Troll_Attack_7
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 427
+        width: 68
+        height: 145
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d1bb5f2864cc4ba0800000000000000
+      internalID: -6103287443243683371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Troll_Attack_8
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 256
+        width: 197
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b4905c072c2228f0800000000000000
+      internalID: -566842056873306956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Troll_Attack_9
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 256
+        width: 223
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e404e486f88eea00800000000000000
+      internalID: 787717577209283813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Troll_Attack_10
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 256
+        width: 218
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 554d95696b8b41d60800000000000000
+      internalID: 7860110344014386261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Troll_Attack_11
+      rect:
+        serializedVersion: 2
+        x: 985
+        y: 256
+        width: 365
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67f007fb8a9a16f50800000000000000
+      internalID: 6872961048575479670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Troll_Enrage01
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 41
+        width: 193
+        height: 189
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a220668f63a93e70800000000000000
+      internalID: 9095480621842571945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Troll_Enrage02
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 39
+        width: 188
+        height: 189
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cc7860e5794b5a30800000000000000
+      internalID: 4205035447705435334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Troll_Regeneration_00
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 40
+        width: 188
+        height: 189
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c85cf836dbed17a40a95bdce970cd54a
+      internalID: -1655588784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Troll_Regeneration_01
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 42
+        width: 188
+        height: 189
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1cd469ad3b12f8444bb2a29570637b65
+      internalID: -1690506707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Troll_Hit
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 40
+        width: 188
+        height: 189
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa4a15a8a44459a4c930a0df648ee567
+      internalID: -72954110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Troll_Dead
+      rect:
+        serializedVersion: 2
+        x: 1148
+        y: 33
+        width: 275
+        height: 108
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8b97b147baed0a47abe8267f662b02b
+      internalID: -228671588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 347916afd9de9d74481822e78e99e14f
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (1)-Photoroom_0": -5513886109925432631
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (1)-Photoroom_1": -7445362941097780613
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (1)-Photoroom_10": 1958813258703298476
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (1)-Photoroom_11": -5048134659254048080
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (1)-Photoroom_12": -3087794679690164706
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (1)-Photoroom_13": 4035430661671440327
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (1)-Photoroom_14": -6940755700276960390
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (1)-Photoroom_15": -3864795961959856742
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (1)-Photoroom_16": -5041581236661831793
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (1)-Photoroom_17": -7699081404727385612
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (1)-Photoroom_18": 6681318141637649160
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (1)-Photoroom_19": 6486086137628955507
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (1)-Photoroom_2": 9035138724022458593
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (1)-Photoroom_20": -6960963134141627941
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (1)-Photoroom_21": 215642264302996452
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (1)-Photoroom_22": -2476959465104426718
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (1)-Photoroom_23": -181530677111874465
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (1)-Photoroom_24": 215306364590563346
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (1)-Photoroom_25": -1825743559648604565
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (1)-Photoroom_26": -9075901165272908463
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (1)-Photoroom_27": -9010141962584701793
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (1)-Photoroom_28": -2704152938198878809
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (1)-Photoroom_29": -7459587205530563574
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (1)-Photoroom_3": -479869019734866101
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (1)-Photoroom_30": 6324898127329635423
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (1)-Photoroom_31": 156857746419041456
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (1)-Photoroom_32": 8148673790252170400
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (1)-Photoroom_33": 2581032932904413477
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (1)-Photoroom_34": 4922264181441959562
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (1)-Photoroom_35": 4642273799151390747
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (1)-Photoroom_36": -5494622470025676652
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (1)-Photoroom_37": 4416870737425067963
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (1)-Photoroom_4": -755938662712608617
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (1)-Photoroom_5": 89868949468529139
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (1)-Photoroom_6": -2018527752128242723
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (1)-Photoroom_7": -4103861519007704080
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (1)-Photoroom_8": -2102397427115329592
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_21_01 (1)-Photoroom_9": 1536459118384032240
+      Mon_Troll_10: 380340825075028347
+      Mon_Troll_11: -2892594862180596840
+      Mon_Troll_12: 122052587507013742
+      Mon_Troll_13: -4529595110701200539
+      Mon_Troll_14: -3630590393429084831
+      Mon_Troll_15: 3202162736399512105
+      Mon_Troll_16: 5261138515308863760
+      Mon_Troll_17: 4745493508123658850
+      Mon_Troll_18: -1065880887775472736
+      Mon_Troll_19: 7893524036766826676
+      Mon_Troll_20: -8605698864892425883
+      Mon_Troll_21: 3241111514374677173
+      Mon_Troll_22: -9057713103984937072
+      Mon_Troll_23: 4619446355047860937
+      Mon_Troll_4: 1075143002414588491
+      Mon_Troll_5: 2219738230988089059
+      Mon_Troll_6: -8554984295978302268
+      Mon_Troll_7: -3026074995648532132
+      Mon_Troll_8: 6692185357321378861
+      Mon_Troll_9: -7615218583231215793
+      Mon_Troll_Attack_0: -5176307871589337337
+      Mon_Troll_Attack_1: 1188970058848323405
+      Mon_Troll_Attack_10: 7860110344014386261
+      Mon_Troll_Attack_11: 6872961048575479670
+      Mon_Troll_Attack_2: -1549626068554311852
+      Mon_Troll_Attack_3: 6954915367935019805
+      Mon_Troll_Attack_4: 2302092368131965526
+      Mon_Troll_Attack_5: 8338786417688315583
+      Mon_Troll_Attack_6: -5725814902533925
+      Mon_Troll_Attack_7: -6103287443243683371
+      Mon_Troll_Attack_8: -566842056873306956
+      Mon_Troll_Attack_9: 787717577209283813
+      Mon_Troll_Dead: -8219316332726833592
+      Mon_Troll_Enrage01: 9095480621842571945
+      Mon_Troll_Enrage02: 4205035447705435334
+      Mon_Troll_Hit: 7779585701465662061
+      Mon_Troll_Regeneration_00: -4403575715347073511
+      Mon_Troll_Regeneration_01: -3878574439145444026
+      Mon_Troll_Run_0: 8756004465859017709
+      Mon_Troll_Run_1: 7419343131805414054
+      Mon_Troll_Run_2: -3543180723503393440
+      Mon_Troll_Run_3: -8102742703380762919
+      Mon_Troll_Run_4: 4754658535148218890
+      Mon_Troll_Run_5: 3061208261991244242
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

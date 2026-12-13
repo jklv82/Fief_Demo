@@ -1,0 +1,431 @@
+fileFormatVersion: 2
+guid: e70359891e3958643920fe4dbe3723d2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6689526264397978332
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_54 (10)-Photoroom_0"
+  - first:
+      213: 8840246402552300199
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_54 (10)-Photoroom_1"
+  - first:
+      213: 6549001851176604259
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_54 (10)-Photoroom_2"
+  - first:
+      213: -8492828444256379051
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_54 (10)-Photoroom_3"
+  - first:
+      213: 5496343735606101430
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_54 (10)-Photoroom_4"
+  - first:
+      213: 8497694176610915489
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_54 (10)-Photoroom_5"
+  - first:
+      213: 8266209565786415020
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_54 (10)-Photoroom_6"
+  - first:
+      213: -2879209080926066243
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_54 (10)-Photoroom_7"
+  - first:
+      213: 7316410786239804935
+    second: Mon_Goblin_0
+  - first:
+      213: -7191864890258893594
+    second: Mon_Goblin_1
+  - first:
+      213: 4356022227749298908
+    second: Mon_Goblin_2
+  - first:
+      213: 536073673890040458
+    second: Mon_Goblin_3
+  - first:
+      213: 4485613643416578280
+    second: Mon_Goblin_4
+  - first:
+      213: 1082154473870903384
+    second: Mon_Goblin_5
+  - first:
+      213: 3572011482824787757
+    second: Mon_Goblin_6
+  - first:
+      213: -4103508624940092037
+    second: Mon_Goblin_7
+  - first:
+      213: 104820421496380418
+    second: Mon_Goblin_8
+  - first:
+      213: -8998977016627036059
+    second: Mon_Goblin_9
+  - first:
+      213: -2173087825965214303
+    second: Mon_Goblin_10
+  - first:
+      213: 8685257084170953495
+    second: Mon_Goblin_11
+  - first:
+      213: -3160089189046797246
+    second: Mon_Goblin_Run_0
+  - first:
+      213: -1478758736561355419
+    second: Mon_Goblin_Run_1
+  - first:
+      213: 1094088788989966612
+    second: Mon_Goblin_Run_2
+  - first:
+      213: 5521935707990729070
+    second: Mon_Goblin_Run_3
+  - first:
+      213: 148458701822817191
+    second: Mon_Goblin_Run_4
+  - first:
+      213: 8793004565815193273
+    second: Mon_Goblin_Run_5
+  - first:
+      213: -1744491451702688848
+    second: Mon_Goblin_Hit
+  - first:
+      213: 4397923030826853618
+    second: Mon_Goblin_Dead
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 170
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Mon_Goblin_Run_0
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 574
+        width: 167
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24c305c10ab1524d0800000000000000
+      internalID: -3160089189046797246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Goblin_Run_1
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 574
+        width: 163
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56541ce83c46a7be0800000000000000
+      internalID: -1478758736561355419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Goblin_Run_2
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 574
+        width: 164
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 419fb74f4fbfe2f00800000000000000
+      internalID: 1094088788989966612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Goblin_Run_3
+      rect:
+        serializedVersion: 2
+        x: 761
+        y: 574
+        width: 165
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e61255b154bd1ac40800000000000000
+      internalID: 5521935707990729070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Goblin_Run_4
+      rect:
+        serializedVersion: 2
+        x: 988
+        y: 574
+        width: 164
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a3f6f9176e6f0200800000000000000
+      internalID: 148458701822817191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Goblin_Run_5
+      rect:
+        serializedVersion: 2
+        x: 1210
+        y: 574
+        width: 166
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9be6dc5b017070a70800000000000000
+      internalID: 8793004565815193273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Goblin_Hit
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 310
+        width: 167
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b34e8374425ac7e0800000000000000
+      internalID: -1744491451702688848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Goblin_Dead
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 310
+        width: 243
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f4a1f102bf880d30800000000000000
+      internalID: 4397923030826853618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_54 (10)-Photoroom_0": 6689526264397978332
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_54 (10)-Photoroom_1": 8840246402552300199
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_54 (10)-Photoroom_2": 6549001851176604259
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_54 (10)-Photoroom_3": -8492828444256379051
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_54 (10)-Photoroom_4": 5496343735606101430
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_54 (10)-Photoroom_5": 8497694176610915489
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_54 (10)-Photoroom_6": 8266209565786415020
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_54 (10)-Photoroom_7": -2879209080926066243
+      Mon_Goblin_0: 7316410786239804935
+      Mon_Goblin_1: -7191864890258893594
+      Mon_Goblin_10: -2173087825965214303
+      Mon_Goblin_11: 8685257084170953495
+      Mon_Goblin_2: 4356022227749298908
+      Mon_Goblin_3: 536073673890040458
+      Mon_Goblin_4: 4485613643416578280
+      Mon_Goblin_5: 1082154473870903384
+      Mon_Goblin_6: 3572011482824787757
+      Mon_Goblin_7: -4103508624940092037
+      Mon_Goblin_8: 104820421496380418
+      Mon_Goblin_9: -8998977016627036059
+      Mon_Goblin_Dead: 4397923030826853618
+      Mon_Goblin_Hit: -1744491451702688848
+      Mon_Goblin_Run_0: -3160089189046797246
+      Mon_Goblin_Run_1: -1478758736561355419
+      Mon_Goblin_Run_2: 1094088788989966612
+      Mon_Goblin_Run_3: 5521935707990729070
+      Mon_Goblin_Run_4: 148458701822817191
+      Mon_Goblin_Run_5: 8793004565815193273
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ad4c67ca429475345af85a05c7fdf68b, type: 3}
+  m_Name: M_301
+  m_EditorClassIdentifier: 
+  enemyID: M_301
+  enemyName: "\uC0C1\uC790"
+  spriteType: 12
+  myRank: 3
+  health: 20
+  speed: 0
+  isEnemy: 0
+  damage: 0
+  isStatic: 1
+  spriteScale: 1
+  score: 0
+  isBoss: 0
+  info: "\uC0C1\uC790"
+  enemyPrefab: {fileID: 7277234343256801850, guid: 937a31e5c2f382e47af3e4aa4a9fd502, type: 3}
+  behaviorId: 
+  projectileId: 
+  patternGroupId: 

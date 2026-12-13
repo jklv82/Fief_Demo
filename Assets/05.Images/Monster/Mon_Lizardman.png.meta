@@ -1,0 +1,407 @@
+fileFormatVersion: 2
+guid: 66533ae6c1664f24093de00dab0f51f4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -236084054711439591
+    second: Mon_Lizardman_0
+  - first:
+      213: 5974716317526345708
+    second: Mon_Lizardman_1
+  - first:
+      213: -1888208039416082537
+    second: Mon_Lizardman_2
+  - first:
+      213: -2558867252512450082
+    second: Mon_Lizardman_3
+  - first:
+      213: -5182569753768419999
+    second: Mon_Lizardman_4
+  - first:
+      213: 4113007188509664729
+    second: Mon_Lizardman_5
+  - first:
+      213: 2622188403816902415
+    second: Mon_Lizardman_6
+  - first:
+      213: 4674490477376266603
+    second: Mon_Lizardman_7
+  - first:
+      213: -381162035994946707
+    second: Mon_Lizardman_8
+  - first:
+      213: 897380786585460068
+    second: Mon_Lizardman_9
+  - first:
+      213: -8456868233259968545
+    second: Mon_Lizardman_10
+  - first:
+      213: -2633387022423814650
+    second: Mon_Lizardman_11
+  - first:
+      213: 4194426453674081557
+    second: Mon_Lizardman_Run_0
+  - first:
+      213: -2314759069681197134
+    second: Mon_Lizardman_Run_1
+  - first:
+      213: -5310959352585092587
+    second: Mon_Lizardman_Run_2
+  - first:
+      213: 5209572364424985708
+    second: Mon_Lizardman_Run_3
+  - first:
+      213: 5668193326814663192
+    second: Mon_Lizardman_Run_4
+  - first:
+      213: 1421368038099416066
+    second: Mon_Lizardman_Run_5
+  - first:
+      213: -7471930935173660669
+    second: Mon_Lizardman_Hit
+  - first:
+      213: -6724834284446016161
+    second: Mon_Lizardman_Dead
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 170
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Mon_Lizardman_Run_0
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 561
+        width: 213
+        height: 195
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51dbeb7f2a8953a30800000000000000
+      internalID: 4194426453674081557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Lizardman_Run_1
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 561
+        width: 194
+        height: 195
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bfd907e3e250efd0800000000000000
+      internalID: -2314759069681197134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Lizardman_Run_2
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 561
+        width: 197
+        height: 195
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51280a48b9eab46b0800000000000000
+      internalID: -5310959352585092587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Lizardman_Run_3
+      rect:
+        serializedVersion: 2
+        x: 735
+        y: 561
+        width: 215
+        height: 195
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6c3e35c67e1c4840800000000000000
+      internalID: 5209572364424985708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Lizardman_Run_4
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 561
+        width: 198
+        height: 195
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8121703acc779ae40800000000000000
+      internalID: 5668193326814663192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Lizardman_Run_5
+      rect:
+        serializedVersion: 2
+        x: 1198
+        y: 561
+        width: 202
+        height: 195
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 204720e23b6b9b310800000000000000
+      internalID: 1421368038099416066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Lizardman_Hit
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 295
+        width: 212
+        height: 194
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 300c8b6076e5e4890800000000000000
+      internalID: -7471930935173660669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Lizardman_Dead
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 295
+        width: 282
+        height: 194
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5d1a3619d69ca2a0800000000000000
+      internalID: -6724834284446016161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: e5b32fe3ce123ce4da02f5d109c3ab80
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Dead: 4674490477376266603
+      Hit: 2622188403816902415
+      Mon_Lizardman_0: -236084054711439591
+      Mon_Lizardman_1: 5974716317526345708
+      Mon_Lizardman_10: -8456868233259968545
+      Mon_Lizardman_11: -2633387022423814650
+      Mon_Lizardman_2: -1888208039416082537
+      Mon_Lizardman_3: -2558867252512450082
+      Mon_Lizardman_4: -5182569753768419999
+      Mon_Lizardman_5: 4113007188509664729
+      Mon_Lizardman_6: 2622188403816902415
+      Mon_Lizardman_7: 4674490477376266603
+      Mon_Lizardman_8: -381162035994946707
+      Mon_Lizardman_9: 897380786585460068
+      Mon_Lizardman_Dead: -6724834284446016161
+      Mon_Lizardman_Hit: -7471930935173660669
+      Mon_Lizardman_Run_0: 4194426453674081557
+      Mon_Lizardman_Run_1: -2314759069681197134
+      Mon_Lizardman_Run_2: -5310959352585092587
+      Mon_Lizardman_Run_3: 5209572364424985708
+      Mon_Lizardman_Run_4: 5668193326814663192
+      Mon_Lizardman_Run_5: 1421368038099416066
+      Run 0: -236084054711439591
+      Run 1: 5974716317526345708
+      Run 2: -1888208039416082537
+      Run 3: -2558867252512450082
+      Run 4: -5182569753768419999
+      Run5: 4113007188509664729
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4f0dc2ff859b80b44b2949c9e77db243, type: 3}
+  m_Name: Proj_Arrow
+  m_EditorClassIdentifier: 
+  projectileId: Proj_Arrow
+  projectileName: "\uD654\uC0B4"
+  projectileType: 0
+  prefabName: Proj_Arrow
+  projectilePrefab: {fileID: 8635651651554813475, guid: 5e5bb32f2e783b54c8593293f05d76d9, type: 3}
+  speed: 6
+  damage: 8
+  lifeTime: 3
+  radius: 0.15
+  pierce: 0
+  isHoming: 0
+  rotateToDir: 1
+  desc: "\uC5D8\uD504 \uAD81\uC218\uAC00 \uBC1C\uC0AC\uD558\uB294 \uC9C1\uC120 \uD654\uC0B4"

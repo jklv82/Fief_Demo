@@ -1,0 +1,439 @@
+fileFormatVersion: 2
+guid: 1d568668bb2d5c647937d1c8badf66d0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6399530690689849075
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_53 (5)-Photoroom_0"
+  - first:
+      213: 127414628611121675
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_53 (5)-Photoroom_1"
+  - first:
+      213: 2527001654544866394
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_53 (5)-Photoroom_2"
+  - first:
+      213: -1857718943971094238
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_53 (5)-Photoroom_3"
+  - first:
+      213: 5093969382929519902
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_53 (5)-Photoroom_4"
+  - first:
+      213: 8597127854956145530
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_53 (5)-Photoroom_5"
+  - first:
+      213: -4739293242356093677
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_53 (5)-Photoroom_6"
+  - first:
+      213: 8522268842871750011
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_53 (5)-Photoroom_7"
+  - first:
+      213: 3432816821011069072
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_53 (5)-Photoroom_8"
+  - first:
+      213: 4500217440820803135
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_53 (5)-Photoroom_9"
+  - first:
+      213: 1743105855382867543
+    second: Mon_Skeleton_0
+  - first:
+      213: 3447189174861588124
+    second: Mon_Skeleton_1
+  - first:
+      213: -8263097928988124632
+    second: Mon_Skeleton_2
+  - first:
+      213: 8061127203442443857
+    second: Mon_Skeleton_3
+  - first:
+      213: -8423076323621858078
+    second: Mon_Skeleton_4
+  - first:
+      213: -725514830712743835
+    second: Mon_Skeleton_5
+  - first:
+      213: 8886025090405956484
+    second: Mon_Skeleton_6
+  - first:
+      213: -5922805833490396347
+    second: Mon_Skeleton_7
+  - first:
+      213: 6374969116137268140
+    second: Mon_Skeleton_8
+  - first:
+      213: -796515850280290050
+    second: Mon_Skeleton_9
+  - first:
+      213: -4402880444221407529
+    second: Mon_Skeleton_10
+  - first:
+      213: 7158533399790118719
+    second: Mon_Skeleton_11
+  - first:
+      213: 391675827357101539
+    second: Mon_Skeleton_Run_0
+  - first:
+      213: -283557663196593044
+    second: Mon_Skeleton_Run_1
+  - first:
+      213: -2630374606844813420
+    second: Mon_Skeleton_Run_2
+  - first:
+      213: -8894611068689658059
+    second: Mon_Skeleton_Run_3
+  - first:
+      213: -2962699919136497283
+    second: Mon_Skeleton_Run_4
+  - first:
+      213: 628235463135549311
+    second: Mon_Skeleton_Run_5
+  - first:
+      213: 5312393336303557249
+    second: Mon_Skeleton_Hit
+  - first:
+      213: 1928678127542283701
+    second: Mon_Skeleton_Dead
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 170
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Mon_Skeleton_Run_0
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 589
+        width: 161
+        height: 186
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ed2abcf6138f6500800000000000000
+      internalID: 391675827357101539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Skeleton_Run_1
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 589
+        width: 155
+        height: 186
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c64c3d3cec9901cf0800000000000000
+      internalID: -283557663196593044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Skeleton_Run_2
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 589
+        width: 162
+        height: 186
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49f9ecc3b380f7bd0800000000000000
+      internalID: -2630374606844813420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Skeleton_Run_3
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 589
+        width: 161
+        height: 186
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53fce73db5eff8480800000000000000
+      internalID: -8894611068689658059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Skeleton_Run_4
+      rect:
+        serializedVersion: 2
+        x: 1012
+        y: 589
+        width: 158
+        height: 186
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d716acfde1062e6d0800000000000000
+      internalID: -2962699919136497283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Skeleton_Run_5
+      rect:
+        serializedVersion: 2
+        x: 1235
+        y: 589
+        width: 161
+        height: 186
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f775f7f33d0f7b800800000000000000
+      internalID: 628235463135549311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Skeleton_Hit
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 315
+        width: 162
+        height: 182
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18a9685d79969b940800000000000000
+      internalID: 5312393336303557249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Skeleton_Dead
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 315
+        width: 251
+        height: 182
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bd2936d98a04ca10800000000000000
+      internalID: 1928678127542283701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 73c72c0a751ebaf448a113329060d59e
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_53 (5)-Photoroom_8": 3432816821011069072
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_53 (5)-Photoroom_9": 4500217440820803135
+      Dead: 8522268842871750011
+      Hit: -4739293242356093677
+      Mon_Skeleton_0: 1743105855382867543
+      Mon_Skeleton_1: 3447189174861588124
+      Mon_Skeleton_10: -4402880444221407529
+      Mon_Skeleton_11: 7158533399790118719
+      Mon_Skeleton_2: -8263097928988124632
+      Mon_Skeleton_3: 8061127203442443857
+      Mon_Skeleton_4: -8423076323621858078
+      Mon_Skeleton_5: -725514830712743835
+      Mon_Skeleton_6: 8886025090405956484
+      Mon_Skeleton_7: -5922805833490396347
+      Mon_Skeleton_8: 6374969116137268140
+      Mon_Skeleton_9: -796515850280290050
+      Mon_Skeleton_Dead: 1928678127542283701
+      Mon_Skeleton_Hit: 5312393336303557249
+      Mon_Skeleton_Run_0: 391675827357101539
+      Mon_Skeleton_Run_1: -283557663196593044
+      Mon_Skeleton_Run_2: -2630374606844813420
+      Mon_Skeleton_Run_3: -8894611068689658059
+      Mon_Skeleton_Run_4: -2962699919136497283
+      Mon_Skeleton_Run_5: 628235463135549311
+      Run 0: -6399530690689849075
+      Run 1: 127414628611121675
+      Run 2: 2527001654544866394
+      Run 3: -1857718943971094238
+      Run 4: 5093969382929519902
+      Run 5: 8597127854956145530
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

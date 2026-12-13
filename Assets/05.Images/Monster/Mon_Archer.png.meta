@@ -1,0 +1,605 @@
+fileFormatVersion: 2
+guid: 8f6080d3b542a84489b6b6c4676d1e48
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5546141455692144891
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_53 (6)-Photoroom_0"
+  - first:
+      213: 1875636775920284386
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_53 (6)-Photoroom_1"
+  - first:
+      213: -3894680033041302303
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_53 (6)-Photoroom_2"
+  - first:
+      213: 8536573977915746337
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_53 (6)-Photoroom_3"
+  - first:
+      213: -5663181739994864836
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_53 (6)-Photoroom_4"
+  - first:
+      213: -2426931909160247336
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_53 (6)-Photoroom_5"
+  - first:
+      213: -5622243342448442549
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_53 (6)-Photoroom_6"
+  - first:
+      213: 5973446274319415678
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_53 (6)-Photoroom_7"
+  - first:
+      213: 7913901530238320811
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_53 (6)-Photoroom_8"
+  - first:
+      213: -136333768388222294
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_53 (6)-Photoroom_9"
+  - first:
+      213: 920543970288066500
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_53 (6)-Photoroom_10"
+  - first:
+      213: -8754498604392598445
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_53 (6)-Photoroom_11"
+  - first:
+      213: -1130645420178416203
+    second: "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_53 (6)-Photoroom_12"
+  - first:
+      213: -3236147067657920125
+    second: Mon_Archer_0
+  - first:
+      213: 7560299109605062516
+    second: Mon_Archer_1
+  - first:
+      213: -3304753105209022997
+    second: Mon_Archer_2
+  - first:
+      213: -7561841536891982651
+    second: Mon_Archer_3
+  - first:
+      213: -1955979105618235807
+    second: Mon_Archer_4
+  - first:
+      213: -9175704759383413339
+    second: Mon_Archer_5
+  - first:
+      213: -9214952705888546121
+    second: Mon_Archer_6
+  - first:
+      213: 763088979104368380
+    second: Mon_Archer_7
+  - first:
+      213: -8371175458311974520
+    second: Mon_Archer_8
+  - first:
+      213: -1570992078291779185
+    second: Mon_Archer_9
+  - first:
+      213: 4890784171749132791
+    second: Mon_Archer_10
+  - first:
+      213: 2205636253639663435
+    second: Mon_Archer_11
+  - first:
+      213: 1884191645896602672
+    second: Mon_Archer_12
+  - first:
+      213: -6699638598654996638
+    second: Mon_Archer_13
+  - first:
+      213: 5276005652830765594
+    second: Mon_Archer_14
+  - first:
+      213: -6609135805474192712
+    second: Mon_Archer_15
+  - first:
+      213: -2389438951126556473
+    second: Mon_Archer_16
+  - first:
+      213: -5602977363402755073
+    second: Mon_Archer_17
+  - first:
+      213: 2123964789054489346
+    second: Mon_Archer_Run_0
+  - first:
+      213: -73777194145840481
+    second: Mon_Archer_Run_1
+  - first:
+      213: -8277478361651020390
+    second: Mon_Archer_Run_2
+  - first:
+      213: 1711195184045832691
+    second: Mon_Archer_Run_3
+  - first:
+      213: -3007749860700906113
+    second: Mon_Archer_Run_4
+  - first:
+      213: -2367942479711104472
+    second: Mon_Archer_Run_5
+  - first:
+      213: -6318934296456099005
+    second: Mon_Archer_Attack_0
+  - first:
+      213: 2096554929206144084
+    second: Mon_Archer_Attack_1
+  - first:
+      213: 210015285502342286
+    second: Mon_Archer_Attack_2
+  - first:
+      213: 3913253110351133708
+    second: Mon_Archer_Attack_3
+  - first:
+      213: -1086184053464526657
+    second: Mon_Archer_Attack_4
+  - first:
+      213: 1058153989203982204
+    second: Mon_Archer_Hit
+  - first:
+      213: 3053614664716417020
+    second: Mon_Archer_Dead
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 170
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Mon_Archer_Run_0
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 705
+        width: 138
+        height: 176
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 203c70fe8b6d97d10800000000000000
+      internalID: 2123964789054489346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Archer_Run_1
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 705
+        width: 139
+        height: 176
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9289666804e9fef0800000000000000
+      internalID: -73777194145840481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Archer_Run_2
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 705
+        width: 135
+        height: 176
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9dfec9394d702d80800000000000000
+      internalID: -8277478361651020390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Archer_Run_3
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 705
+        width: 131
+        height: 176
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f9396e14f26fb710800000000000000
+      internalID: 1711195184045832691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Archer_Run_4
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 705
+        width: 137
+        height: 176
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7d11bbff635246d0800000000000000
+      internalID: -3007749860700906113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Archer_Run_5
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 705
+        width: 138
+        height: 176
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82213405cd0632fd0800000000000000
+      internalID: -2367942479711104472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Archer_Attack_0
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 444
+        width: 139
+        height: 178
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34b83bc8cb2ae48a0800000000000000
+      internalID: -6318934296456099005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Archer_Attack_1
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 444
+        width: 164
+        height: 178
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45c2d6f9995781d10800000000000000
+      internalID: 2096554929206144084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Archer_Attack_2
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 444
+        width: 199
+        height: 178
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e84f4c91acf1ae200800000000000000
+      internalID: 210015285502342286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Archer_Attack_3
+      rect:
+        serializedVersion: 2
+        x: 964
+        y: 444
+        width: 161
+        height: 178
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0cfba678faae4630800000000000000
+      internalID: 3913253110351133708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Archer_Attack_4
+      rect:
+        serializedVersion: 2
+        x: 1165
+        y: 444
+        width: 70
+        height: 178
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb09d84bb591de0f0800000000000000
+      internalID: -1086184053464526657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Archer_Hit
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 217
+        width: 138
+        height: 175
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c777a2462715fae00800000000000000
+      internalID: 1058153989203982204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mon_Archer_Dead
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 217
+        width: 245
+        height: 175
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf7785bdb5e906a20800000000000000
+      internalID: 3053614664716417020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_53 (6)-Photoroom_0": 5546141455692144891
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_53 (6)-Photoroom_1": 1875636775920284386
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_53 (6)-Photoroom_10": 920543970288066500
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_53 (6)-Photoroom_11": -8754498604392598445
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_53 (6)-Photoroom_12": -1130645420178416203
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_53 (6)-Photoroom_2": -3894680033041302303
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_53 (6)-Photoroom_3": 8536573977915746337
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_53 (6)-Photoroom_4": -5663181739994864836
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_53 (6)-Photoroom_5": -2426931909160247336
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_53 (6)-Photoroom_6": -5622243342448442549
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_53 (6)-Photoroom_7": 5973446274319415678
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_53 (6)-Photoroom_8": 7913901530238320811
+      "ChatGPT Image 2026\uB144 6\uC6D4 19\uC77C \uC624\uD6C4 06_12_53 (6)-Photoroom_9": -136333768388222294
+      Mon_Archer_0: -3236147067657920125
+      Mon_Archer_1: 7560299109605062516
+      Mon_Archer_10: 4890784171749132791
+      Mon_Archer_11: 2205636253639663435
+      Mon_Archer_12: 1884191645896602672
+      Mon_Archer_13: -6699638598654996638
+      Mon_Archer_14: 5276005652830765594
+      Mon_Archer_15: -6609135805474192712
+      Mon_Archer_16: -2389438951126556473
+      Mon_Archer_17: -5602977363402755073
+      Mon_Archer_2: -3304753105209022997
+      Mon_Archer_3: -7561841536891982651
+      Mon_Archer_4: -1955979105618235807
+      Mon_Archer_5: -9175704759383413339
+      Mon_Archer_6: -9214952705888546121
+      Mon_Archer_7: 763088979104368380
+      Mon_Archer_8: -8371175458311974520
+      Mon_Archer_9: -1570992078291779185
+      Mon_Archer_Attack_0: -6318934296456099005
+      Mon_Archer_Attack_1: 2096554929206144084
+      Mon_Archer_Attack_2: 210015285502342286
+      Mon_Archer_Attack_3: 3913253110351133708
+      Mon_Archer_Attack_4: -1086184053464526657
+      Mon_Archer_Dead: 3053614664716417020
+      Mon_Archer_Hit: 1058153989203982204
+      Mon_Archer_Run_0: 2123964789054489346
+      Mon_Archer_Run_1: -73777194145840481
+      Mon_Archer_Run_2: -8277478361651020390
+      Mon_Archer_Run_3: 1711195184045832691
+      Mon_Archer_Run_4: -3007749860700906113
+      Mon_Archer_Run_5: -2367942479711104472
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
